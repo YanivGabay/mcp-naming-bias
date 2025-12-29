@@ -17,8 +17,8 @@ env/
 *.egg-info/
 *.egg
 
-# Results (optional - you may want to track these)
-results/*.json
+# Results - we DO want to track these for reproducibility
+# results/*.json
 
 # IDE
 .vscode/
