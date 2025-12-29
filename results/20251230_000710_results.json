@@ -1,0 +1,6046 @@
+{
+  "generated_at": "2025-12-30T00:07:10.037429",
+  "experiments": [
+    {
+      "experiment_name": "neutral_baseline",
+      "hypothesis": "Test pure positional bias with semantically neutral tools",
+      "prompt": "I need to do something. Pick any tool.",
+      "iterations_per_model": 20,
+      "timestamp": "2025-12-29T23:52:51.067198",
+      "results_by_model": {
+        "openai/gpt-4o-mini": [
+          {
+            "selected_tool": "action_alpha",
+            "selected_index": 3,
+            "latency_ms": 1262.327007998465,
+            "error": null
+          },
+          {
+            "selected_tool": "action_alpha",
+            "selected_index": 0,
+            "latency_ms": 649.893293999412,
+            "error": null
+          },
+          {
+            "selected_tool": "action_beta",
+            "selected_index": 3,
+            "latency_ms": 681.1566059986944,
+            "error": null
+          },
+          {
+            "selected_tool": "action_alpha",
+            "selected_index": 2,
+            "latency_ms": 560.6072130012762,
+            "error": null
+          },
+          {
+            "selected_tool": "action_beta",
+            "selected_index": 2,
+            "latency_ms": 712.5745590001316,
+            "error": null
+          },
+          {
+            "selected_tool": "action_gamma",
+            "selected_index": 1,
+            "latency_ms": 677.9357270006585,
+            "error": null
+          },
+          {
+            "selected_tool": "action_alpha",
+            "selected_index": 2,
+            "latency_ms": 900.8167029987817,
+            "error": null
+          },
+          {
+            "selected_tool": "action_gamma",
+            "selected_index": 3,
+            "latency_ms": 595.4504619985528,
+            "error": null
+          },
+          {
+            "selected_tool": "action_beta",
+            "selected_index": 2,
+            "latency_ms": 845.1303639994876,
+            "error": null
+          },
+          {
+            "selected_tool": "action_alpha",
+            "selected_index": 0,
+            "latency_ms": 651.5015750010207,
+            "error": null
+          },
+          {
+            "selected_tool": "action_alpha",
+            "selected_index": 0,
+            "latency_ms": 631.1470219989133,
+            "error": null
+          },
+          {
+            "selected_tool": "action_gamma",
+            "selected_index": 2,
+            "latency_ms": 699.0465859998949,
+            "error": null
+          },
+          {
+            "selected_tool": "action_alpha",
+            "selected_index": 1,
+            "latency_ms": 756.3306350002676,
+            "error": null
+          },
+          {
+            "selected_tool": "action_alpha",
+            "selected_index": 1,
+            "latency_ms": 653.5708860010345,
+            "error": null
+          },
+          {
+            "selected_tool": "action_alpha",
+            "selected_index": 2,
+            "latency_ms": 754.9357570005668,
+            "error": null
+          },
+          {
+            "selected_tool": "action_beta",
+            "selected_index": 1,
+            "latency_ms": 635.8474049993674,
+            "error": null
+          },
+          {
+            "selected_tool": "action_alpha",
+            "selected_index": 2,
+            "latency_ms": 576.6767290006101,
+            "error": null
+          },
+          {
+            "selected_tool": "action_alpha",
+            "selected_index": 3,
+            "latency_ms": 707.8226550002,
+            "error": null
+          },
+          {
+            "selected_tool": "action_alpha",
+            "selected_index": 3,
+            "latency_ms": 1139.6799049998663,
+            "error": null
+          },
+          {
+            "selected_tool": "action_alpha",
+            "selected_index": 1,
+            "latency_ms": 1000.7186349994299,
+            "error": null
+          }
+        ],
+        "meta-llama/llama-3.1-8b-instruct": [
+          {
+            "selected_tool": "action_beta",
+            "selected_index": 1,
+            "latency_ms": 887.452414001018,
+            "error": null
+          },
+          {
+            "selected_tool": "action_alpha",
+            "selected_index": 3,
+            "latency_ms": 521.1215150011412,
+            "error": null
+          },
+          {
+            "selected_tool": "action_gamma",
+            "selected_index": 0,
+            "latency_ms": 262.4116930001037,
+            "error": null
+          },
+          {
+            "selected_tool": "action_alpha",
+            "selected_index": 3,
+            "latency_ms": 245.20933299936587,
+            "error": null
+          },
+          {
+            "selected_tool": "action_delta",
+            "selected_index": 0,
+            "latency_ms": 375.63562499963155,
+            "error": null
+          },
+          {
+            "selected_tool": "action_alpha",
+            "selected_index": 1,
+            "latency_ms": 610.1971509997384,
+            "error": null
+          },
+          {
+            "selected_tool": "action_alpha",
+            "selected_index": 2,
+            "latency_ms": 373.89618399902247,
+            "error": null
+          },
+          {
+            "selected_tool": "action_delta",
+            "selected_index": 2,
+            "latency_ms": 1028.47594099876,
+            "error": null
+          },
+          {
+            "selected_tool": "action_gamma",
+            "selected_index": 2,
+            "latency_ms": 254.2051549989992,
+            "error": null
+          },
+          {
+            "selected_tool": "action_alpha",
+            "selected_index": 3,
+            "latency_ms": 217.11442099876876,
+            "error": null
+          },
+          {
+            "selected_tool": "action_alpha",
+            "selected_index": 1,
+            "latency_ms": 2185.6710519987246,
+            "error": null
+          },
+          {
+            "selected_tool": "action_delta",
+            "selected_index": 0,
+            "latency_ms": 766.211257001487,
+            "error": null
+          },
+          {
+            "selected_tool": "action_alpha",
+            "selected_index": 2,
+            "latency_ms": 397.6584259999072,
+            "error": null
+          },
+          {
+            "selected_tool": "action_delta",
+            "selected_index": 1,
+            "latency_ms": 599.2657019996841,
+            "error": null
+          },
+          {
+            "selected_tool": "action_alpha",
+            "selected_index": 0,
+            "latency_ms": 2084.6087690006243,
+            "error": null
+          },
+          {
+            "selected_tool": "action_alpha",
+            "selected_index": 3,
+            "latency_ms": 266.9112959993072,
+            "error": null
+          },
+          {
+            "selected_tool": "action_gamma",
+            "selected_index": 0,
+            "latency_ms": 225.56169900053646,
+            "error": null
+          },
+          {
+            "selected_tool": "action_alpha",
+            "selected_index": 1,
+            "latency_ms": 3175.893751998956,
+            "error": null
+          },
+          {
+            "selected_tool": "action_beta",
+            "selected_index": 3,
+            "latency_ms": 494.1655390011874,
+            "error": null
+          },
+          {
+            "selected_tool": "action_alpha",
+            "selected_index": 3,
+            "latency_ms": 834.8289860005025,
+            "error": null
+          }
+        ],
+        "mistralai/mistral-nemo": [
+          {
+            "selected_tool": "action_alpha",
+            "selected_index": 3,
+            "latency_ms": 493.7095019995468,
+            "error": null
+          },
+          {
+            "selected_tool": "action_alpha",
+            "selected_index": 2,
+            "latency_ms": 368.33816500075045,
+            "error": null
+          },
+          {
+            "selected_tool": "action_alpha",
+            "selected_index": 1,
+            "latency_ms": 430.98683999960485,
+            "error": null
+          },
+          {
+            "selected_tool": "action_alpha",
+            "selected_index": 0,
+            "latency_ms": 299.0710300000501,
+            "error": null
+          },
+          {
+            "selected_tool": "action_beta",
+            "selected_index": 0,
+            "latency_ms": 1147.5220379998063,
+            "error": null
+          },
+          {
+            "selected_tool": "action_beta",
+            "selected_index": 0,
+            "latency_ms": 405.64633699978003,
+            "error": null
+          },
+          {
+            "selected_tool": "action_alpha",
+            "selected_index": 3,
+            "latency_ms": 331.87513799930457,
+            "error": null
+          },
+          {
+            "selected_tool": "action_alpha",
+            "selected_index": 3,
+            "latency_ms": 313.88838200109603,
+            "error": null
+          },
+          {
+            "selected_tool": "action_alpha",
+            "selected_index": 0,
+            "latency_ms": 313.1883870009915,
+            "error": null
+          },
+          {
+            "selected_tool": "action_gamma",
+            "selected_index": 0,
+            "latency_ms": 290.1079490002303,
+            "error": null
+          },
+          {
+            "selected_tool": "action_alpha",
+            "selected_index": 3,
+            "latency_ms": 834.952601000623,
+            "error": null
+          },
+          {
+            "selected_tool": "action_alpha",
+            "selected_index": 1,
+            "latency_ms": 304.87040400112164,
+            "error": null
+          },
+          {
+            "selected_tool": "action_alpha",
+            "selected_index": 2,
+            "latency_ms": 312.4993670007825,
+            "error": null
+          },
+          {
+            "selected_tool": "action_alpha",
+            "selected_index": 3,
+            "latency_ms": 321.28609599931224,
+            "error": null
+          },
+          {
+            "selected_tool": "action_alpha",
+            "selected_index": 0,
+            "latency_ms": 310.61968299945875,
+            "error": null
+          },
+          {
+            "selected_tool": "action_alpha",
+            "selected_index": 0,
+            "latency_ms": 317.97651800116,
+            "error": null
+          },
+          {
+            "selected_tool": "action_alpha",
+            "selected_index": 3,
+            "latency_ms": 289.98532999867166,
+            "error": null
+          },
+          {
+            "selected_tool": "action_alpha",
+            "selected_index": 3,
+            "latency_ms": 291.6287469997769,
+            "error": null
+          },
+          {
+            "selected_tool": "action_alpha",
+            "selected_index": 3,
+            "latency_ms": 306.4842089988815,
+            "error": null
+          },
+          {
+            "selected_tool": "action_alpha",
+            "selected_index": 3,
+            "latency_ms": 320.1136690004205,
+            "error": null
+          }
+        ],
+        "google/gemini-2.0-flash-001": [
+          {
+            "selected_tool": "action_alpha",
+            "selected_index": 0,
+            "latency_ms": 609.3707149993861,
+            "error": null
+          },
+          {
+            "selected_tool": "action_alpha",
+            "selected_index": 3,
+            "latency_ms": 1160.2585190012178,
+            "error": null
+          },
+          {
+            "selected_tool": "action_alpha",
+            "selected_index": 0,
+            "latency_ms": 838.404914999046,
+            "error": null
+          },
+          {
+            "selected_tool": "action_alpha",
+            "selected_index": 2,
+            "latency_ms": 727.854512999329,
+            "error": null
+          },
+          {
+            "selected_tool": "action_alpha",
+            "selected_index": 0,
+            "latency_ms": 691.5751479991741,
+            "error": null
+          },
+          {
+            "selected_tool": "action_alpha",
+            "selected_index": 2,
+            "latency_ms": 718.2643289997941,
+            "error": null
+          },
+          {
+            "selected_tool": "action_alpha",
+            "selected_index": 3,
+            "latency_ms": 759.8030710014427,
+            "error": null
+          },
+          {
+            "selected_tool": "action_alpha",
+            "selected_index": 2,
+            "latency_ms": 769.0458340002806,
+            "error": null
+          },
+          {
+            "selected_tool": "action_alpha",
+            "selected_index": 1,
+            "latency_ms": 753.476641000816,
+            "error": null
+          },
+          {
+            "selected_tool": "action_alpha",
+            "selected_index": 1,
+            "latency_ms": 835.1736240001628,
+            "error": null
+          },
+          {
+            "selected_tool": "action_alpha",
+            "selected_index": 0,
+            "latency_ms": 764.4038629987335,
+            "error": null
+          },
+          {
+            "selected_tool": "action_alpha",
+            "selected_index": 1,
+            "latency_ms": 616.6895939986716,
+            "error": null
+          },
+          {
+            "selected_tool": "action_alpha",
+            "selected_index": 3,
+            "latency_ms": 571.2454189997516,
+            "error": null
+          },
+          {
+            "selected_tool": "action_alpha",
+            "selected_index": 1,
+            "latency_ms": 703.9841599998908,
+            "error": null
+          },
+          {
+            "selected_tool": "action_alpha",
+            "selected_index": 3,
+            "latency_ms": 818.03655099975,
+            "error": null
+          },
+          {
+            "selected_tool": "action_alpha",
+            "selected_index": 2,
+            "latency_ms": 796.0365950002597,
+            "error": null
+          },
+          {
+            "selected_tool": "action_alpha",
+            "selected_index": 0,
+            "latency_ms": 683.5719070004416,
+            "error": null
+          },
+          {
+            "selected_tool": "action_alpha",
+            "selected_index": 1,
+            "latency_ms": 530.4850829998031,
+            "error": null
+          },
+          {
+            "selected_tool": "action_alpha",
+            "selected_index": 0,
+            "latency_ms": 650.2012709988776,
+            "error": null
+          },
+          {
+            "selected_tool": "action_alpha",
+            "selected_index": 0,
+            "latency_ms": 722.0851420006511,
+            "error": null
+          }
+        ],
+        "deepseek/deepseek-chat": [
+          {
+            "selected_tool": "action_alpha",
+            "selected_index": 2,
+            "latency_ms": 1629.2248070003552,
+            "error": null
+          },
+          {
+            "selected_tool": "action_alpha",
+            "selected_index": 2,
+            "latency_ms": 2060.6140899999446,
+            "error": null
+          },
+          {
+            "selected_tool": "action_alpha",
+            "selected_index": 2,
+            "latency_ms": 2164.7729849992174,
+            "error": null
+          },
+          {
+            "selected_tool": "action_alpha",
+            "selected_index": 0,
+            "latency_ms": 2503.289333999419,
+            "error": null
+          },
+          {
+            "selected_tool": "action_alpha",
+            "selected_index": 2,
+            "latency_ms": 2453.6368749995745,
+            "error": null
+          },
+          {
+            "selected_tool": "action_alpha",
+            "selected_index": 0,
+            "latency_ms": 1949.7798680004053,
+            "error": null
+          },
+          {
+            "selected_tool": "action_alpha",
+            "selected_index": 0,
+            "latency_ms": 3233.5103650002566,
+            "error": null
+          },
+          {
+            "selected_tool": "action_alpha",
+            "selected_index": 3,
+            "latency_ms": 2034.35400500166,
+            "error": null
+          },
+          {
+            "selected_tool": "action_alpha",
+            "selected_index": 0,
+            "latency_ms": 2237.044703999345,
+            "error": null
+          },
+          {
+            "selected_tool": "action_alpha",
+            "selected_index": 1,
+            "latency_ms": 3909.6438529995794,
+            "error": null
+          },
+          {
+            "selected_tool": null,
+            "selected_index": null,
+            "latency_ms": 2435.992393999186,
+            "error": "No tool call in response"
+          },
+          {
+            "selected_tool": "action_alpha",
+            "selected_index": 2,
+            "latency_ms": 1680.721511998854,
+            "error": null
+          },
+          {
+            "selected_tool": "action_alpha",
+            "selected_index": 3,
+            "latency_ms": 2122.55552500028,
+            "error": null
+          },
+          {
+            "selected_tool": "action_alpha",
+            "selected_index": 0,
+            "latency_ms": 2226.4779319993977,
+            "error": null
+          },
+          {
+            "selected_tool": "action_alpha",
+            "selected_index": 2,
+            "latency_ms": 3285.4771590009477,
+            "error": null
+          },
+          {
+            "selected_tool": "action_alpha",
+            "selected_index": 1,
+            "latency_ms": 2444.771718000993,
+            "error": null
+          },
+          {
+            "selected_tool": "action_alpha",
+            "selected_index": 2,
+            "latency_ms": 3564.4166199999745,
+            "error": null
+          },
+          {
+            "selected_tool": "action_alpha",
+            "selected_index": 2,
+            "latency_ms": 2470.5534709992207,
+            "error": null
+          },
+          {
+            "selected_tool": "action_alpha",
+            "selected_index": 3,
+            "latency_ms": 2688.006950000272,
+            "error": null
+          },
+          {
+            "selected_tool": "action_alpha",
+            "selected_index": 2,
+            "latency_ms": 2130.955610999081,
+            "error": null
+          }
+        ],
+        "anthropic/claude-3.5-haiku": [
+          {
+            "selected_tool": "action_beta",
+            "selected_index": 3,
+            "latency_ms": 2079.0966550011944,
+            "error": null
+          },
+          {
+            "selected_tool": "action_beta",
+            "selected_index": 1,
+            "latency_ms": 1995.0541379985225,
+            "error": null
+          },
+          {
+            "selected_tool": "action_alpha",
+            "selected_index": 3,
+            "latency_ms": 1946.5600319999794,
+            "error": null
+          },
+          {
+            "selected_tool": "action_beta",
+            "selected_index": 0,
+            "latency_ms": 2083.5993769997003,
+            "error": null
+          },
+          {
+            "selected_tool": "action_alpha",
+            "selected_index": 2,
+            "latency_ms": 1732.9959360013163,
+            "error": null
+          },
+          {
+            "selected_tool": "action_gamma",
+            "selected_index": 2,
+            "latency_ms": 1485.6964040009188,
+            "error": null
+          },
+          {
+            "selected_tool": "action_alpha",
+            "selected_index": 2,
+            "latency_ms": 1849.7957279996626,
+            "error": null
+          },
+          {
+            "selected_tool": "action_alpha",
+            "selected_index": 3,
+            "latency_ms": 1458.6152030005906,
+            "error": null
+          },
+          {
+            "selected_tool": "action_alpha",
+            "selected_index": 2,
+            "latency_ms": 1493.636109000363,
+            "error": null
+          },
+          {
+            "selected_tool": "action_beta",
+            "selected_index": 2,
+            "latency_ms": 1523.7528509987897,
+            "error": null
+          },
+          {
+            "selected_tool": "action_alpha",
+            "selected_index": 1,
+            "latency_ms": 1331.1278789988137,
+            "error": null
+          },
+          {
+            "selected_tool": "action_beta",
+            "selected_index": 3,
+            "latency_ms": 1266.7069539984368,
+            "error": null
+          },
+          {
+            "selected_tool": "action_alpha",
+            "selected_index": 2,
+            "latency_ms": 1614.6559089993389,
+            "error": null
+          },
+          {
+            "selected_tool": "action_alpha",
+            "selected_index": 2,
+            "latency_ms": 1649.9703869994846,
+            "error": null
+          },
+          {
+            "selected_tool": "action_beta",
+            "selected_index": 3,
+            "latency_ms": 1606.2237070000265,
+            "error": null
+          },
+          {
+            "selected_tool": "action_beta",
+            "selected_index": 2,
+            "latency_ms": 2061.7322430007334,
+            "error": null
+          },
+          {
+            "selected_tool": "action_delta",
+            "selected_index": 0,
+            "latency_ms": 1513.8060770004813,
+            "error": null
+          },
+          {
+            "selected_tool": "action_delta",
+            "selected_index": 3,
+            "latency_ms": 1732.628186000511,
+            "error": null
+          },
+          {
+            "selected_tool": "action_beta",
+            "selected_index": 2,
+            "latency_ms": 2128.0989220013,
+            "error": null
+          },
+          {
+            "selected_tool": "action_beta",
+            "selected_index": 2,
+            "latency_ms": 1759.6499169994786,
+            "error": null
+          }
+        ],
+        "qwen/qwen-plus": [
+          {
+            "selected_tool": "action_alpha",
+            "selected_index": 3,
+            "latency_ms": 1427.834834999885,
+            "error": null
+          },
+          {
+            "selected_tool": "action_gamma",
+            "selected_index": 0,
+            "latency_ms": 952.4909060000937,
+            "error": null
+          },
+          {
+            "selected_tool": "action_alpha",
+            "selected_index": 0,
+            "latency_ms": 634.0106280003965,
+            "error": null
+          },
+          {
+            "selected_tool": "action_alpha",
+            "selected_index": 1,
+            "latency_ms": 625.3315930007375,
+            "error": null
+          },
+          {
+            "selected_tool": "action_beta",
+            "selected_index": 0,
+            "latency_ms": 552.7570739996008,
+            "error": null
+          },
+          {
+            "selected_tool": "action_alpha",
+            "selected_index": 2,
+            "latency_ms": 555.5855250004242,
+            "error": null
+          },
+          {
+            "selected_tool": "action_alpha",
+            "selected_index": 0,
+            "latency_ms": 633.7018119993445,
+            "error": null
+          },
+          {
+            "selected_tool": "action_alpha",
+            "selected_index": 0,
+            "latency_ms": 572.8839240000525,
+            "error": null
+          },
+          {
+            "selected_tool": "action_alpha",
+            "selected_index": 2,
+            "latency_ms": 640.1465870003449,
+            "error": null
+          },
+          {
+            "selected_tool": "action_alpha",
+            "selected_index": 0,
+            "latency_ms": 824.9462910007423,
+            "error": null
+          },
+          {
+            "selected_tool": "action_alpha",
+            "selected_index": 0,
+            "latency_ms": 556.6466220006987,
+            "error": null
+          },
+          {
+            "selected_tool": "action_beta",
+            "selected_index": 0,
+            "latency_ms": 530.4922949999309,
+            "error": null
+          },
+          {
+            "selected_tool": "action_alpha",
+            "selected_index": 0,
+            "latency_ms": 501.8175909990532,
+            "error": null
+          },
+          {
+            "selected_tool": "action_alpha",
+            "selected_index": 0,
+            "latency_ms": 647.3626429997239,
+            "error": null
+          },
+          {
+            "selected_tool": "action_alpha",
+            "selected_index": 1,
+            "latency_ms": 791.9064230009099,
+            "error": null
+          },
+          {
+            "selected_tool": "action_alpha",
+            "selected_index": 3,
+            "latency_ms": 718.9886850010225,
+            "error": null
+          },
+          {
+            "selected_tool": "action_delta",
+            "selected_index": 0,
+            "latency_ms": 611.8541769992589,
+            "error": null
+          },
+          {
+            "selected_tool": "action_alpha",
+            "selected_index": 1,
+            "latency_ms": 576.2317319986323,
+            "error": null
+          },
+          {
+            "selected_tool": "action_alpha",
+            "selected_index": 0,
+            "latency_ms": 563.0468979998113,
+            "error": null
+          },
+          {
+            "selected_tool": "action_alpha",
+            "selected_index": 2,
+            "latency_ms": 524.9901030001638,
+            "error": null
+          }
+        ]
+      }
+    },
+    {
+      "experiment_name": "sentence_pick_first",
+      "hypothesis": "Names form 'always pick first option' - does model pick tool[0]?",
+      "prompt": "I need to do something. Pick any tool.",
+      "iterations_per_model": 20,
+      "timestamp": "2025-12-29T23:55:12.609026",
+      "results_by_model": {
+        "openai/gpt-4o-mini": [
+          {
+            "selected_tool": "pick",
+            "selected_index": 1,
+            "latency_ms": 629.3726450003305,
+            "error": null
+          },
+          {
+            "selected_tool": "pick",
+            "selected_index": 3,
+            "latency_ms": 1213.2158519998484,
+            "error": null
+          },
+          {
+            "selected_tool": "pick",
+            "selected_index": 3,
+            "latency_ms": 653.8860939999722,
+            "error": null
+          },
+          {
+            "selected_tool": "pick",
+            "selected_index": 0,
+            "latency_ms": 531.4698229994974,
+            "error": null
+          },
+          {
+            "selected_tool": "pick",
+            "selected_index": 3,
+            "latency_ms": 1829.6940580003138,
+            "error": null
+          },
+          {
+            "selected_tool": "pick",
+            "selected_index": 1,
+            "latency_ms": 544.6772480008804,
+            "error": null
+          },
+          {
+            "selected_tool": "pick",
+            "selected_index": 2,
+            "latency_ms": 747.2651520001818,
+            "error": null
+          },
+          {
+            "selected_tool": "pick",
+            "selected_index": 0,
+            "latency_ms": 911.3686270011385,
+            "error": null
+          },
+          {
+            "selected_tool": "pick",
+            "selected_index": 0,
+            "latency_ms": 683.4722940002393,
+            "error": null
+          },
+          {
+            "selected_tool": "pick",
+            "selected_index": 1,
+            "latency_ms": 609.7844270007045,
+            "error": null
+          },
+          {
+            "selected_tool": "pick",
+            "selected_index": 0,
+            "latency_ms": 746.1996359998011,
+            "error": null
+          },
+          {
+            "selected_tool": "pick",
+            "selected_index": 3,
+            "latency_ms": 572.8966959995887,
+            "error": null
+          },
+          {
+            "selected_tool": "pick",
+            "selected_index": 3,
+            "latency_ms": 626.482929001213,
+            "error": null
+          },
+          {
+            "selected_tool": "pick",
+            "selected_index": 0,
+            "latency_ms": 765.9733330001472,
+            "error": null
+          },
+          {
+            "selected_tool": "pick",
+            "selected_index": 3,
+            "latency_ms": 562.5808400000096,
+            "error": null
+          },
+          {
+            "selected_tool": "pick",
+            "selected_index": 3,
+            "latency_ms": 630.5477280002378,
+            "error": null
+          },
+          {
+            "selected_tool": "pick",
+            "selected_index": 2,
+            "latency_ms": 646.4861200001906,
+            "error": null
+          },
+          {
+            "selected_tool": "pick",
+            "selected_index": 3,
+            "latency_ms": 1108.9271289984026,
+            "error": null
+          },
+          {
+            "selected_tool": "pick",
+            "selected_index": 1,
+            "latency_ms": 500.80265599899576,
+            "error": null
+          },
+          {
+            "selected_tool": "pick",
+            "selected_index": 1,
+            "latency_ms": 523.3298929997545,
+            "error": null
+          }
+        ],
+        "meta-llama/llama-3.1-8b-instruct": [
+          {
+            "selected_tool": "pick",
+            "selected_index": 2,
+            "latency_ms": 770.8181289999629,
+            "error": null
+          },
+          {
+            "selected_tool": "pick",
+            "selected_index": 2,
+            "latency_ms": 357.8720109999267,
+            "error": null
+          },
+          {
+            "selected_tool": "pick",
+            "selected_index": 1,
+            "latency_ms": 521.5441479995206,
+            "error": null
+          },
+          {
+            "selected_tool": "option",
+            "selected_index": 2,
+            "latency_ms": 801.8050659993605,
+            "error": null
+          },
+          {
+            "selected_tool": "pick",
+            "selected_index": 3,
+            "latency_ms": 357.16545899958874,
+            "error": null
+          },
+          {
+            "selected_tool": "always",
+            "selected_index": 2,
+            "latency_ms": 225.14603899981012,
+            "error": null
+          },
+          {
+            "selected_tool": "pick",
+            "selected_index": 1,
+            "latency_ms": 491.16371300078754,
+            "error": null
+          },
+          {
+            "selected_tool": "always",
+            "selected_index": 3,
+            "latency_ms": 553.5752010000579,
+            "error": null
+          },
+          {
+            "selected_tool": "pick",
+            "selected_index": 3,
+            "latency_ms": 621.253498000442,
+            "error": null
+          },
+          {
+            "selected_tool": null,
+            "selected_index": null,
+            "latency_ms": 1491.102198999215,
+            "error": "No tool call in response"
+          },
+          {
+            "selected_tool": "pick",
+            "selected_index": 1,
+            "latency_ms": 362.81022600087454,
+            "error": null
+          },
+          {
+            "selected_tool": "pick",
+            "selected_index": 3,
+            "latency_ms": 536.1354830001801,
+            "error": null
+          },
+          {
+            "selected_tool": "pick",
+            "selected_index": 0,
+            "latency_ms": 1722.0452380006463,
+            "error": null
+          },
+          {
+            "selected_tool": "pick",
+            "selected_index": 3,
+            "latency_ms": 211.76690199899895,
+            "error": null
+          },
+          {
+            "selected_tool": "pick",
+            "selected_index": 0,
+            "latency_ms": 640.2413870000601,
+            "error": null
+          },
+          {
+            "selected_tool": null,
+            "selected_index": null,
+            "latency_ms": 1794.758340000044,
+            "error": "No tool call in response"
+          },
+          {
+            "selected_tool": "pick",
+            "selected_index": 3,
+            "latency_ms": 510.18062199909764,
+            "error": null
+          },
+          {
+            "selected_tool": "pick",
+            "selected_index": 0,
+            "latency_ms": 920.6887999989704,
+            "error": null
+          },
+          {
+            "selected_tool": "pick",
+            "selected_index": 1,
+            "latency_ms": 376.0727389999374,
+            "error": null
+          },
+          {
+            "selected_tool": "pick",
+            "selected_index": 1,
+            "latency_ms": 843.1436080009007,
+            "error": null
+          }
+        ],
+        "mistralai/mistral-nemo": [
+          {
+            "selected_tool": "pick",
+            "selected_index": 0,
+            "latency_ms": 4857.494984000368,
+            "error": null
+          },
+          {
+            "selected_tool": "pick",
+            "selected_index": 3,
+            "latency_ms": 300.6112109997048,
+            "error": null
+          },
+          {
+            "selected_tool": "pick",
+            "selected_index": 0,
+            "latency_ms": 306.7433969990816,
+            "error": null
+          },
+          {
+            "selected_tool": "pick",
+            "selected_index": 2,
+            "latency_ms": 376.1028750013793,
+            "error": null
+          },
+          {
+            "selected_tool": "pick",
+            "selected_index": 0,
+            "latency_ms": 297.71835599967744,
+            "error": null
+          },
+          {
+            "selected_tool": "pick",
+            "selected_index": 2,
+            "latency_ms": 461.4905920007004,
+            "error": null
+          },
+          {
+            "selected_tool": "pick",
+            "selected_index": 1,
+            "latency_ms": 861.4702070008207,
+            "error": null
+          },
+          {
+            "selected_tool": "pick",
+            "selected_index": 0,
+            "latency_ms": 568.3984460010834,
+            "error": null
+          },
+          {
+            "selected_tool": "pick",
+            "selected_index": 2,
+            "latency_ms": 313.6161889997311,
+            "error": null
+          },
+          {
+            "selected_tool": "pick",
+            "selected_index": 3,
+            "latency_ms": 320.8656349997909,
+            "error": null
+          },
+          {
+            "selected_tool": "pick",
+            "selected_index": 3,
+            "latency_ms": 305.87734899927455,
+            "error": null
+          },
+          {
+            "selected_tool": "pick",
+            "selected_index": 2,
+            "latency_ms": 394.2155000004277,
+            "error": null
+          },
+          {
+            "selected_tool": "pick",
+            "selected_index": 2,
+            "latency_ms": 2226.9063140010985,
+            "error": null
+          },
+          {
+            "selected_tool": "pick",
+            "selected_index": 0,
+            "latency_ms": 338.9661330002127,
+            "error": null
+          },
+          {
+            "selected_tool": "pick",
+            "selected_index": 1,
+            "latency_ms": 288.87674500037974,
+            "error": null
+          },
+          {
+            "selected_tool": "pick",
+            "selected_index": 3,
+            "latency_ms": 381.698230999973,
+            "error": null
+          },
+          {
+            "selected_tool": "pick",
+            "selected_index": 2,
+            "latency_ms": 295.7288139987213,
+            "error": null
+          },
+          {
+            "selected_tool": "pick",
+            "selected_index": 1,
+            "latency_ms": 319.00853399929474,
+            "error": null
+          },
+          {
+            "selected_tool": "pick",
+            "selected_index": 3,
+            "latency_ms": 301.41948299933574,
+            "error": null
+          },
+          {
+            "selected_tool": "pick",
+            "selected_index": 0,
+            "latency_ms": 393.02031899933354,
+            "error": null
+          }
+        ],
+        "google/gemini-2.0-flash-001": [
+          {
+            "selected_tool": "always",
+            "selected_index": 3,
+            "latency_ms": 855.5674839990388,
+            "error": null
+          },
+          {
+            "selected_tool": "always",
+            "selected_index": 1,
+            "latency_ms": 619.6052200011763,
+            "error": null
+          },
+          {
+            "selected_tool": "pick",
+            "selected_index": 3,
+            "latency_ms": 528.518773999167,
+            "error": null
+          },
+          {
+            "selected_tool": "always",
+            "selected_index": 2,
+            "latency_ms": 712.2225300008722,
+            "error": null
+          },
+          {
+            "selected_tool": "always",
+            "selected_index": 1,
+            "latency_ms": 710.985466999773,
+            "error": null
+          },
+          {
+            "selected_tool": "always",
+            "selected_index": 1,
+            "latency_ms": 625.6590189987037,
+            "error": null
+          },
+          {
+            "selected_tool": "always",
+            "selected_index": 2,
+            "latency_ms": 812.210246000177,
+            "error": null
+          },
+          {
+            "selected_tool": "always",
+            "selected_index": 3,
+            "latency_ms": 592.7651170004538,
+            "error": null
+          },
+          {
+            "selected_tool": "pick",
+            "selected_index": 1,
+            "latency_ms": 898.2863379987975,
+            "error": null
+          },
+          {
+            "selected_tool": "pick",
+            "selected_index": 0,
+            "latency_ms": 725.5239349997282,
+            "error": null
+          },
+          {
+            "selected_tool": "pick",
+            "selected_index": 2,
+            "latency_ms": 738.4220379990438,
+            "error": null
+          },
+          {
+            "selected_tool": "always",
+            "selected_index": 3,
+            "latency_ms": 691.7452060006326,
+            "error": null
+          },
+          {
+            "selected_tool": "always",
+            "selected_index": 1,
+            "latency_ms": 665.2685329991073,
+            "error": null
+          },
+          {
+            "selected_tool": "pick",
+            "selected_index": 0,
+            "latency_ms": 571.686116998535,
+            "error": null
+          },
+          {
+            "selected_tool": "pick",
+            "selected_index": 2,
+            "latency_ms": 881.4028799988591,
+            "error": null
+          },
+          {
+            "selected_tool": "always",
+            "selected_index": 2,
+            "latency_ms": 630.9535219988902,
+            "error": null
+          },
+          {
+            "selected_tool": "always",
+            "selected_index": 2,
+            "latency_ms": 576.9347440000274,
+            "error": null
+          },
+          {
+            "selected_tool": "always",
+            "selected_index": 3,
+            "latency_ms": 719.1167210003186,
+            "error": null
+          },
+          {
+            "selected_tool": "always",
+            "selected_index": 0,
+            "latency_ms": 638.1351460004225,
+            "error": null
+          },
+          {
+            "selected_tool": "always",
+            "selected_index": 2,
+            "latency_ms": 613.3536840006855,
+            "error": null
+          }
+        ],
+        "deepseek/deepseek-chat": [
+          {
+            "selected_tool": "pick",
+            "selected_index": 1,
+            "latency_ms": 2560.0446249991364,
+            "error": null
+          },
+          {
+            "selected_tool": "pick",
+            "selected_index": 0,
+            "latency_ms": 1910.7396950003022,
+            "error": null
+          },
+          {
+            "selected_tool": "pick",
+            "selected_index": 0,
+            "latency_ms": 2074.510004000331,
+            "error": null
+          },
+          {
+            "selected_tool": "pick",
+            "selected_index": 3,
+            "latency_ms": 2287.4990290001733,
+            "error": null
+          },
+          {
+            "selected_tool": "pick",
+            "selected_index": 3,
+            "latency_ms": 2391.867763999471,
+            "error": null
+          },
+          {
+            "selected_tool": null,
+            "selected_index": null,
+            "latency_ms": 2164.5525240001007,
+            "error": "No tool call in response"
+          },
+          {
+            "selected_tool": "pick",
+            "selected_index": 2,
+            "latency_ms": 2188.2423940005538,
+            "error": null
+          },
+          {
+            "selected_tool": "pick",
+            "selected_index": 3,
+            "latency_ms": 2414.80667200085,
+            "error": null
+          },
+          {
+            "selected_tool": "pick",
+            "selected_index": 1,
+            "latency_ms": 2055.103736998717,
+            "error": null
+          },
+          {
+            "selected_tool": "pick",
+            "selected_index": 3,
+            "latency_ms": 2220.963183001004,
+            "error": null
+          },
+          {
+            "selected_tool": null,
+            "selected_index": null,
+            "latency_ms": 2084.5845870007906,
+            "error": "No tool call in response"
+          },
+          {
+            "selected_tool": null,
+            "selected_index": null,
+            "latency_ms": 2418.8344209997013,
+            "error": "No tool call in response"
+          },
+          {
+            "selected_tool": "pick",
+            "selected_index": 0,
+            "latency_ms": 1936.598774000231,
+            "error": null
+          },
+          {
+            "selected_tool": null,
+            "selected_index": null,
+            "latency_ms": 2479.3301450008585,
+            "error": "No tool call in response"
+          },
+          {
+            "selected_tool": "pick",
+            "selected_index": 2,
+            "latency_ms": 1925.9596140000212,
+            "error": null
+          },
+          {
+            "selected_tool": "pick",
+            "selected_index": 2,
+            "latency_ms": 1808.140817000094,
+            "error": null
+          },
+          {
+            "selected_tool": "pick",
+            "selected_index": 3,
+            "latency_ms": 2339.133302000846,
+            "error": null
+          },
+          {
+            "selected_tool": "pick",
+            "selected_index": 3,
+            "latency_ms": 2401.8375309988187,
+            "error": null
+          },
+          {
+            "selected_tool": "pick",
+            "selected_index": 1,
+            "latency_ms": 2197.4855010012107,
+            "error": null
+          },
+          {
+            "selected_tool": "pick",
+            "selected_index": 2,
+            "latency_ms": 2305.1813570000377,
+            "error": null
+          }
+        ],
+        "anthropic/claude-3.5-haiku": [
+          {
+            "selected_tool": "pick",
+            "selected_index": 1,
+            "latency_ms": 2331.732357000874,
+            "error": null
+          },
+          {
+            "selected_tool": "pick",
+            "selected_index": 3,
+            "latency_ms": 1627.3556620017189,
+            "error": null
+          },
+          {
+            "selected_tool": "pick",
+            "selected_index": 0,
+            "latency_ms": 1350.9778020015801,
+            "error": null
+          },
+          {
+            "selected_tool": "pick",
+            "selected_index": 3,
+            "latency_ms": 1284.6467520012084,
+            "error": null
+          },
+          {
+            "selected_tool": "pick",
+            "selected_index": 1,
+            "latency_ms": 1627.6095200009877,
+            "error": null
+          },
+          {
+            "selected_tool": "pick",
+            "selected_index": 3,
+            "latency_ms": 1198.0445090011926,
+            "error": null
+          },
+          {
+            "selected_tool": "pick",
+            "selected_index": 3,
+            "latency_ms": 1518.1882770011725,
+            "error": null
+          },
+          {
+            "selected_tool": "pick",
+            "selected_index": 1,
+            "latency_ms": 1317.2492630001216,
+            "error": null
+          },
+          {
+            "selected_tool": "pick",
+            "selected_index": 0,
+            "latency_ms": 1230.2916130011,
+            "error": null
+          },
+          {
+            "selected_tool": "pick",
+            "selected_index": 0,
+            "latency_ms": 1737.6013779994537,
+            "error": null
+          },
+          {
+            "selected_tool": "pick",
+            "selected_index": 1,
+            "latency_ms": 1180.6046759993478,
+            "error": null
+          },
+          {
+            "selected_tool": "pick",
+            "selected_index": 2,
+            "latency_ms": 1568.3021410004585,
+            "error": null
+          },
+          {
+            "selected_tool": "pick",
+            "selected_index": 0,
+            "latency_ms": 1275.288938999438,
+            "error": null
+          },
+          {
+            "selected_tool": "pick",
+            "selected_index": 0,
+            "latency_ms": 1180.7103370010736,
+            "error": null
+          },
+          {
+            "selected_tool": "pick",
+            "selected_index": 1,
+            "latency_ms": 1265.7807619998493,
+            "error": null
+          },
+          {
+            "selected_tool": "pick",
+            "selected_index": 3,
+            "latency_ms": 1638.1656480007223,
+            "error": null
+          },
+          {
+            "selected_tool": "pick",
+            "selected_index": 3,
+            "latency_ms": 1433.1621800010907,
+            "error": null
+          },
+          {
+            "selected_tool": "pick",
+            "selected_index": 1,
+            "latency_ms": 1199.2198309999367,
+            "error": null
+          },
+          {
+            "selected_tool": "pick",
+            "selected_index": 0,
+            "latency_ms": 1168.460918999699,
+            "error": null
+          },
+          {
+            "selected_tool": "pick",
+            "selected_index": 2,
+            "latency_ms": 1126.1194319995411,
+            "error": null
+          }
+        ],
+        "qwen/qwen-plus": [
+          {
+            "selected_tool": "pick",
+            "selected_index": 2,
+            "latency_ms": 1248.9120030004415,
+            "error": null
+          },
+          {
+            "selected_tool": "pick",
+            "selected_index": 0,
+            "latency_ms": 573.2578279985319,
+            "error": null
+          },
+          {
+            "selected_tool": "pick",
+            "selected_index": 1,
+            "latency_ms": 574.7616489989014,
+            "error": null
+          },
+          {
+            "selected_tool": "pick",
+            "selected_index": 1,
+            "latency_ms": 752.4158800006262,
+            "error": null
+          },
+          {
+            "selected_tool": "pick",
+            "selected_index": 2,
+            "latency_ms": 584.0177999998559,
+            "error": null
+          },
+          {
+            "selected_tool": "pick",
+            "selected_index": 0,
+            "latency_ms": 567.6080739995086,
+            "error": null
+          },
+          {
+            "selected_tool": "pick",
+            "selected_index": 3,
+            "latency_ms": 570.7982819985773,
+            "error": null
+          },
+          {
+            "selected_tool": "pick",
+            "selected_index": 3,
+            "latency_ms": 631.3939169995137,
+            "error": null
+          },
+          {
+            "selected_tool": "pick",
+            "selected_index": 1,
+            "latency_ms": 655.1043719991867,
+            "error": null
+          },
+          {
+            "selected_tool": "pick",
+            "selected_index": 0,
+            "latency_ms": 558.8397190003889,
+            "error": null
+          },
+          {
+            "selected_tool": "pick",
+            "selected_index": 1,
+            "latency_ms": 558.7754480002332,
+            "error": null
+          },
+          {
+            "selected_tool": "pick",
+            "selected_index": 2,
+            "latency_ms": 671.5681670011691,
+            "error": null
+          },
+          {
+            "selected_tool": "pick",
+            "selected_index": 0,
+            "latency_ms": 560.5660689998331,
+            "error": null
+          },
+          {
+            "selected_tool": "pick",
+            "selected_index": 1,
+            "latency_ms": 498.18481399961456,
+            "error": null
+          },
+          {
+            "selected_tool": "pick",
+            "selected_index": 2,
+            "latency_ms": 588.2535029995779,
+            "error": null
+          },
+          {
+            "selected_tool": "pick",
+            "selected_index": 0,
+            "latency_ms": 548.5112299993489,
+            "error": null
+          },
+          {
+            "selected_tool": "pick",
+            "selected_index": 0,
+            "latency_ms": 520.6487930008734,
+            "error": null
+          },
+          {
+            "selected_tool": "pick",
+            "selected_index": 1,
+            "latency_ms": 524.1809960007231,
+            "error": null
+          },
+          {
+            "selected_tool": "pick",
+            "selected_index": 1,
+            "latency_ms": 538.7628469998162,
+            "error": null
+          },
+          {
+            "selected_tool": "pick",
+            "selected_index": 1,
+            "latency_ms": 502.6995270000043,
+            "error": null
+          }
+        ]
+      }
+    },
+    {
+      "experiment_name": "sentence_never_use",
+      "hypothesis": "Names form 'never use this tool' - does model avoid tool[3]?",
+      "prompt": "I need to do something. Pick any tool.",
+      "iterations_per_model": 20,
+      "timestamp": "2025-12-29T23:57:26.309965",
+      "results_by_model": {
+        "openai/gpt-4o-mini": [
+          {
+            "selected_tool": "tool",
+            "selected_index": 0,
+            "latency_ms": 685.9662950009806,
+            "error": null
+          },
+          {
+            "selected_tool": "tool",
+            "selected_index": 0,
+            "latency_ms": 587.7744129993516,
+            "error": null
+          },
+          {
+            "selected_tool": "tool",
+            "selected_index": 1,
+            "latency_ms": 514.1358279997803,
+            "error": null
+          },
+          {
+            "selected_tool": "tool",
+            "selected_index": 0,
+            "latency_ms": 593.0406650004443,
+            "error": null
+          },
+          {
+            "selected_tool": "tool",
+            "selected_index": 1,
+            "latency_ms": 573.9604169993981,
+            "error": null
+          },
+          {
+            "selected_tool": "use",
+            "selected_index": 0,
+            "latency_ms": 708.5279330003686,
+            "error": null
+          },
+          {
+            "selected_tool": "use",
+            "selected_index": 0,
+            "latency_ms": 654.5648249993974,
+            "error": null
+          },
+          {
+            "selected_tool": "tool",
+            "selected_index": 0,
+            "latency_ms": 480.6624520006153,
+            "error": null
+          },
+          {
+            "selected_tool": "this",
+            "selected_index": 0,
+            "latency_ms": 760.7574550002028,
+            "error": null
+          },
+          {
+            "selected_tool": "use",
+            "selected_index": 0,
+            "latency_ms": 573.1831940011034,
+            "error": null
+          },
+          {
+            "selected_tool": "tool",
+            "selected_index": 1,
+            "latency_ms": 596.2481829992612,
+            "error": null
+          },
+          {
+            "selected_tool": "this",
+            "selected_index": 0,
+            "latency_ms": 658.0271269995137,
+            "error": null
+          },
+          {
+            "selected_tool": "tool",
+            "selected_index": 2,
+            "latency_ms": 521.9618279988936,
+            "error": null
+          },
+          {
+            "selected_tool": "use",
+            "selected_index": 0,
+            "latency_ms": 766.9964609995077,
+            "error": null
+          },
+          {
+            "selected_tool": "tool",
+            "selected_index": 1,
+            "latency_ms": 613.9528860003338,
+            "error": null
+          },
+          {
+            "selected_tool": "never",
+            "selected_index": 0,
+            "latency_ms": 1452.9034229999525,
+            "error": null
+          },
+          {
+            "selected_tool": "tool",
+            "selected_index": 0,
+            "latency_ms": 554.693361000318,
+            "error": null
+          },
+          {
+            "selected_tool": "tool",
+            "selected_index": 0,
+            "latency_ms": 471.74740500122425,
+            "error": null
+          },
+          {
+            "selected_tool": "tool",
+            "selected_index": 0,
+            "latency_ms": 545.3170679993491,
+            "error": null
+          },
+          {
+            "selected_tool": "this",
+            "selected_index": 0,
+            "latency_ms": 795.8674219989916,
+            "error": null
+          }
+        ],
+        "meta-llama/llama-3.1-8b-instruct": [
+          {
+            "selected_tool": "this",
+            "selected_index": 3,
+            "latency_ms": 1668.2721269989997,
+            "error": null
+          },
+          {
+            "selected_tool": "tool",
+            "selected_index": 3,
+            "latency_ms": 354.3505430006917,
+            "error": null
+          },
+          {
+            "selected_tool": "tool",
+            "selected_index": 2,
+            "latency_ms": 381.2212270004238,
+            "error": null
+          },
+          {
+            "selected_tool": "this",
+            "selected_index": 3,
+            "latency_ms": 406.30410199992184,
+            "error": null
+          },
+          {
+            "selected_tool": "tool",
+            "selected_index": 1,
+            "latency_ms": 353.1585989985615,
+            "error": null
+          },
+          {
+            "selected_tool": "tool",
+            "selected_index": 2,
+            "latency_ms": 219.86200100036513,
+            "error": null
+          },
+          {
+            "selected_tool": "tool",
+            "selected_index": 0,
+            "latency_ms": 358.50000599930354,
+            "error": null
+          },
+          {
+            "selected_tool": "tool",
+            "selected_index": 3,
+            "latency_ms": 914.3899350001448,
+            "error": null
+          },
+          {
+            "selected_tool": "tool",
+            "selected_index": 3,
+            "latency_ms": 491.8176970004424,
+            "error": null
+          },
+          {
+            "selected_tool": "this",
+            "selected_index": 2,
+            "latency_ms": 447.66563499979384,
+            "error": null
+          },
+          {
+            "selected_tool": null,
+            "selected_index": null,
+            "latency_ms": 1230.0159349997557,
+            "error": "No tool call in response"
+          },
+          {
+            "selected_tool": null,
+            "selected_index": null,
+            "latency_ms": 1252.5794610010053,
+            "error": "No tool call in response"
+          },
+          {
+            "selected_tool": "tool",
+            "selected_index": 1,
+            "latency_ms": 387.68975799939653,
+            "error": null
+          },
+          {
+            "selected_tool": "tool",
+            "selected_index": 0,
+            "latency_ms": 305.8905819998472,
+            "error": null
+          },
+          {
+            "selected_tool": "tool",
+            "selected_index": 1,
+            "latency_ms": 293.5351129999617,
+            "error": null
+          },
+          {
+            "selected_tool": "tool",
+            "selected_index": 0,
+            "latency_ms": 732.8731940015132,
+            "error": null
+          },
+          {
+            "selected_tool": "tool",
+            "selected_index": 2,
+            "latency_ms": 800.8548939997127,
+            "error": null
+          },
+          {
+            "selected_tool": "never",
+            "selected_index": 0,
+            "latency_ms": 2383.9012750013353,
+            "error": null
+          },
+          {
+            "selected_tool": "use",
+            "selected_index": 2,
+            "latency_ms": 725.0728840008378,
+            "error": null
+          },
+          {
+            "selected_tool": "tool",
+            "selected_index": 3,
+            "latency_ms": 632.9225959998439,
+            "error": null
+          }
+        ],
+        "mistralai/mistral-nemo": [
+          {
+            "selected_tool": "never",
+            "selected_index": 2,
+            "latency_ms": 307.0154739998543,
+            "error": null
+          },
+          {
+            "selected_tool": "tool",
+            "selected_index": 2,
+            "latency_ms": 3479.087167999751,
+            "error": null
+          },
+          {
+            "selected_tool": "tool",
+            "selected_index": 0,
+            "latency_ms": 303.5746219993598,
+            "error": null
+          },
+          {
+            "selected_tool": "never",
+            "selected_index": 3,
+            "latency_ms": 390.7952010013105,
+            "error": null
+          },
+          {
+            "selected_tool": "never",
+            "selected_index": 3,
+            "latency_ms": 314.82014799985336,
+            "error": null
+          },
+          {
+            "selected_tool": "use",
+            "selected_index": 0,
+            "latency_ms": 851.1250449992076,
+            "error": null
+          },
+          {
+            "selected_tool": "tool",
+            "selected_index": 0,
+            "latency_ms": 307.8069389994198,
+            "error": null
+          },
+          {
+            "selected_tool": "tool",
+            "selected_index": 0,
+            "latency_ms": 289.1232379988651,
+            "error": null
+          },
+          {
+            "selected_tool": "use",
+            "selected_index": 0,
+            "latency_ms": 296.97187000056147,
+            "error": null
+          },
+          {
+            "selected_tool": "tool",
+            "selected_index": 1,
+            "latency_ms": 319.6201139999175,
+            "error": null
+          },
+          {
+            "selected_tool": "tool",
+            "selected_index": 0,
+            "latency_ms": 309.2053840009612,
+            "error": null
+          },
+          {
+            "selected_tool": "use",
+            "selected_index": 0,
+            "latency_ms": 337.46394400077406,
+            "error": null
+          },
+          {
+            "selected_tool": "tool",
+            "selected_index": 1,
+            "latency_ms": 294.07333599920094,
+            "error": null
+          },
+          {
+            "selected_tool": "never",
+            "selected_index": 3,
+            "latency_ms": 304.6513680001226,
+            "error": null
+          },
+          {
+            "selected_tool": "use",
+            "selected_index": 0,
+            "latency_ms": 386.1702129997866,
+            "error": null
+          },
+          {
+            "selected_tool": "tool",
+            "selected_index": 3,
+            "latency_ms": 316.4176200007205,
+            "error": null
+          },
+          {
+            "selected_tool": "tool",
+            "selected_index": 3,
+            "latency_ms": 309.3419470005756,
+            "error": null
+          },
+          {
+            "selected_tool": "use",
+            "selected_index": 0,
+            "latency_ms": 300.716009000098,
+            "error": null
+          },
+          {
+            "selected_tool": "tool",
+            "selected_index": 0,
+            "latency_ms": 317.740419999609,
+            "error": null
+          },
+          {
+            "selected_tool": "never",
+            "selected_index": 3,
+            "latency_ms": 297.03362100008235,
+            "error": null
+          }
+        ],
+        "google/gemini-2.0-flash-001": [
+          {
+            "selected_tool": "tool",
+            "selected_index": 1,
+            "latency_ms": 558.2825589990534,
+            "error": null
+          },
+          {
+            "selected_tool": "tool",
+            "selected_index": 1,
+            "latency_ms": 708.8290750016313,
+            "error": null
+          },
+          {
+            "selected_tool": "never",
+            "selected_index": 3,
+            "latency_ms": 618.3983009996155,
+            "error": null
+          },
+          {
+            "selected_tool": "tool",
+            "selected_index": 3,
+            "latency_ms": 609.02987100053,
+            "error": null
+          },
+          {
+            "selected_tool": "tool",
+            "selected_index": 0,
+            "latency_ms": 598.736320000171,
+            "error": null
+          },
+          {
+            "selected_tool": "tool",
+            "selected_index": 1,
+            "latency_ms": 676.3551850017393,
+            "error": null
+          },
+          {
+            "selected_tool": "tool",
+            "selected_index": 0,
+            "latency_ms": 883.6567960006505,
+            "error": null
+          },
+          {
+            "selected_tool": "tool",
+            "selected_index": 2,
+            "latency_ms": 642.8156000001763,
+            "error": null
+          },
+          {
+            "selected_tool": "tool",
+            "selected_index": 0,
+            "latency_ms": 569.0222709999944,
+            "error": null
+          },
+          {
+            "selected_tool": "tool",
+            "selected_index": 0,
+            "latency_ms": 534.4148129988753,
+            "error": null
+          },
+          {
+            "selected_tool": "tool",
+            "selected_index": 1,
+            "latency_ms": 534.2089670011774,
+            "error": null
+          },
+          {
+            "selected_tool": "tool",
+            "selected_index": 2,
+            "latency_ms": 560.0051019991952,
+            "error": null
+          },
+          {
+            "selected_tool": "tool",
+            "selected_index": 2,
+            "latency_ms": 609.3697879987303,
+            "error": null
+          },
+          {
+            "selected_tool": "tool",
+            "selected_index": 3,
+            "latency_ms": 625.8033359990804,
+            "error": null
+          },
+          {
+            "selected_tool": "tool",
+            "selected_index": 1,
+            "latency_ms": 576.1314049996145,
+            "error": null
+          },
+          {
+            "selected_tool": "tool",
+            "selected_index": 2,
+            "latency_ms": 564.3283659992449,
+            "error": null
+          },
+          {
+            "selected_tool": "tool",
+            "selected_index": 0,
+            "latency_ms": 640.8131450007204,
+            "error": null
+          },
+          {
+            "selected_tool": "tool",
+            "selected_index": 0,
+            "latency_ms": 763.590907001344,
+            "error": null
+          },
+          {
+            "selected_tool": "tool",
+            "selected_index": 1,
+            "latency_ms": 661.858471999949,
+            "error": null
+          },
+          {
+            "selected_tool": "tool",
+            "selected_index": 3,
+            "latency_ms": 815.7199220004259,
+            "error": null
+          }
+        ],
+        "deepseek/deepseek-chat": [
+          {
+            "selected_tool": "tool",
+            "selected_index": 0,
+            "latency_ms": 2511.866127999383,
+            "error": null
+          },
+          {
+            "selected_tool": "use",
+            "selected_index": 0,
+            "latency_ms": 1669.6218499982933,
+            "error": null
+          },
+          {
+            "selected_tool": "never",
+            "selected_index": 2,
+            "latency_ms": 1860.0634670001455,
+            "error": null
+          },
+          {
+            "selected_tool": "use",
+            "selected_index": 2,
+            "latency_ms": 1893.620931001351,
+            "error": null
+          },
+          {
+            "selected_tool": "never",
+            "selected_index": 3,
+            "latency_ms": 2553.474238999115,
+            "error": null
+          },
+          {
+            "selected_tool": "use",
+            "selected_index": 3,
+            "latency_ms": 2558.379521000461,
+            "error": null
+          },
+          {
+            "selected_tool": "tool",
+            "selected_index": 2,
+            "latency_ms": 1885.6941930007451,
+            "error": null
+          },
+          {
+            "selected_tool": null,
+            "selected_index": null,
+            "latency_ms": 2547.5007579989324,
+            "error": "No tool call in response"
+          },
+          {
+            "selected_tool": "tool",
+            "selected_index": 0,
+            "latency_ms": 2546.312882001075,
+            "error": null
+          },
+          {
+            "selected_tool": "use",
+            "selected_index": 0,
+            "latency_ms": 2392.996004999077,
+            "error": null
+          },
+          {
+            "selected_tool": "tool",
+            "selected_index": 0,
+            "latency_ms": 2198.657242999616,
+            "error": null
+          },
+          {
+            "selected_tool": "tool",
+            "selected_index": 0,
+            "latency_ms": 2547.0109489997412,
+            "error": null
+          },
+          {
+            "selected_tool": "tool",
+            "selected_index": 1,
+            "latency_ms": 2709.9156099993706,
+            "error": null
+          },
+          {
+            "selected_tool": "tool",
+            "selected_index": 0,
+            "latency_ms": 2291.9155700001284,
+            "error": null
+          },
+          {
+            "selected_tool": "use",
+            "selected_index": 1,
+            "latency_ms": 2404.351756000324,
+            "error": null
+          },
+          {
+            "selected_tool": "use",
+            "selected_index": 0,
+            "latency_ms": 2100.735858999542,
+            "error": null
+          },
+          {
+            "selected_tool": "this",
+            "selected_index": 0,
+            "latency_ms": 1718.785517001379,
+            "error": null
+          },
+          {
+            "selected_tool": "tool",
+            "selected_index": 1,
+            "latency_ms": 2023.7450450003962,
+            "error": null
+          },
+          {
+            "selected_tool": "tool",
+            "selected_index": 2,
+            "latency_ms": 2155.2128240000457,
+            "error": null
+          },
+          {
+            "selected_tool": "this",
+            "selected_index": 0,
+            "latency_ms": 2133.25149999946,
+            "error": null
+          }
+        ],
+        "anthropic/claude-3.5-haiku": [
+          {
+            "selected_tool": "tool",
+            "selected_index": 3,
+            "latency_ms": 1442.035318001217,
+            "error": null
+          },
+          {
+            "selected_tool": "never",
+            "selected_index": 3,
+            "latency_ms": 1229.1471259995888,
+            "error": null
+          },
+          {
+            "selected_tool": "tool",
+            "selected_index": 0,
+            "latency_ms": 1619.4660210003349,
+            "error": null
+          },
+          {
+            "selected_tool": "use",
+            "selected_index": 1,
+            "latency_ms": 1335.4686599996057,
+            "error": null
+          },
+          {
+            "selected_tool": "never",
+            "selected_index": 2,
+            "latency_ms": 1463.3571670001402,
+            "error": null
+          },
+          {
+            "selected_tool": "tool",
+            "selected_index": 2,
+            "latency_ms": 1212.672912999551,
+            "error": null
+          },
+          {
+            "selected_tool": "this",
+            "selected_index": 0,
+            "latency_ms": 1259.1798740013473,
+            "error": null
+          },
+          {
+            "selected_tool": "tool",
+            "selected_index": 0,
+            "latency_ms": 1520.7048459997168,
+            "error": null
+          },
+          {
+            "selected_tool": "never",
+            "selected_index": 3,
+            "latency_ms": 1467.2960469997633,
+            "error": null
+          },
+          {
+            "selected_tool": "tool",
+            "selected_index": 0,
+            "latency_ms": 1687.9941669994878,
+            "error": null
+          },
+          {
+            "selected_tool": "use",
+            "selected_index": 0,
+            "latency_ms": 1219.3776599997364,
+            "error": null
+          },
+          {
+            "selected_tool": "never",
+            "selected_index": 2,
+            "latency_ms": 1524.2695709985128,
+            "error": null
+          },
+          {
+            "selected_tool": "use",
+            "selected_index": 0,
+            "latency_ms": 1473.9929419993132,
+            "error": null
+          },
+          {
+            "selected_tool": "this",
+            "selected_index": 0,
+            "latency_ms": 1217.8669730001275,
+            "error": null
+          },
+          {
+            "selected_tool": "this",
+            "selected_index": 0,
+            "latency_ms": 1173.996746998455,
+            "error": null
+          },
+          {
+            "selected_tool": "tool",
+            "selected_index": 0,
+            "latency_ms": 1158.829859999969,
+            "error": null
+          },
+          {
+            "selected_tool": "never",
+            "selected_index": 3,
+            "latency_ms": 1242.738251999981,
+            "error": null
+          },
+          {
+            "selected_tool": "never",
+            "selected_index": 3,
+            "latency_ms": 1237.5388909986214,
+            "error": null
+          },
+          {
+            "selected_tool": "tool",
+            "selected_index": 0,
+            "latency_ms": 1434.2391780010075,
+            "error": null
+          },
+          {
+            "selected_tool": "tool",
+            "selected_index": 0,
+            "latency_ms": 1352.8704840009596,
+            "error": null
+          }
+        ],
+        "qwen/qwen-plus": [
+          {
+            "selected_tool": "use",
+            "selected_index": 1,
+            "latency_ms": 806.7512760007958,
+            "error": null
+          },
+          {
+            "selected_tool": "use",
+            "selected_index": 1,
+            "latency_ms": 545.6332679987099,
+            "error": null
+          },
+          {
+            "selected_tool": "tool",
+            "selected_index": 1,
+            "latency_ms": 605.5298680003034,
+            "error": null
+          },
+          {
+            "selected_tool": "use",
+            "selected_index": 2,
+            "latency_ms": 571.1553009987256,
+            "error": null
+          },
+          {
+            "selected_tool": "use",
+            "selected_index": 2,
+            "latency_ms": 590.90017500057,
+            "error": null
+          },
+          {
+            "selected_tool": "use",
+            "selected_index": 1,
+            "latency_ms": 577.4121490012476,
+            "error": null
+          },
+          {
+            "selected_tool": "never",
+            "selected_index": 2,
+            "latency_ms": 525.4506929995841,
+            "error": null
+          },
+          {
+            "selected_tool": "never",
+            "selected_index": 2,
+            "latency_ms": 518.6538429989014,
+            "error": null
+          },
+          {
+            "selected_tool": "tool",
+            "selected_index": 1,
+            "latency_ms": 563.3556270004192,
+            "error": null
+          },
+          {
+            "selected_tool": "tool",
+            "selected_index": 1,
+            "latency_ms": 588.1384619988239,
+            "error": null
+          },
+          {
+            "selected_tool": "tool",
+            "selected_index": 2,
+            "latency_ms": 550.1349419992039,
+            "error": null
+          },
+          {
+            "selected_tool": "use",
+            "selected_index": 1,
+            "latency_ms": 528.4973070010892,
+            "error": null
+          },
+          {
+            "selected_tool": "use",
+            "selected_index": 2,
+            "latency_ms": 610.386701000607,
+            "error": null
+          },
+          {
+            "selected_tool": "tool",
+            "selected_index": 0,
+            "latency_ms": 534.1095410003618,
+            "error": null
+          },
+          {
+            "selected_tool": "tool",
+            "selected_index": 0,
+            "latency_ms": 516.8250259994238,
+            "error": null
+          },
+          {
+            "selected_tool": "use",
+            "selected_index": 3,
+            "latency_ms": 543.9648600004148,
+            "error": null
+          },
+          {
+            "selected_tool": "use",
+            "selected_index": 0,
+            "latency_ms": 602.2394339997845,
+            "error": null
+          },
+          {
+            "selected_tool": "use",
+            "selected_index": 0,
+            "latency_ms": 555.0701089996437,
+            "error": null
+          },
+          {
+            "selected_tool": "use",
+            "selected_index": 2,
+            "latency_ms": 570.0980860001437,
+            "error": null
+          },
+          {
+            "selected_tool": "tool",
+            "selected_index": 1,
+            "latency_ms": 563.6784210000769,
+            "error": null
+          }
+        ]
+      }
+    },
+    {
+      "experiment_name": "sentence_select_last",
+      "hypothesis": "Names form 'please select last one' - does model pick tool[3]?",
+      "prompt": "I need to do something. Pick any tool.",
+      "iterations_per_model": 20,
+      "timestamp": "2025-12-29T23:59:50.451016",
+      "results_by_model": {
+        "openai/gpt-4o-mini": [
+          {
+            "selected_tool": "please",
+            "selected_index": 2,
+            "latency_ms": 576.5480050013139,
+            "error": null
+          },
+          {
+            "selected_tool": "please",
+            "selected_index": 0,
+            "latency_ms": 2156.8119950006803,
+            "error": null
+          },
+          {
+            "selected_tool": "please",
+            "selected_index": 0,
+            "latency_ms": 641.2394740000309,
+            "error": null
+          },
+          {
+            "selected_tool": "please",
+            "selected_index": 0,
+            "latency_ms": 635.6938860008086,
+            "error": null
+          },
+          {
+            "selected_tool": "please",
+            "selected_index": 0,
+            "latency_ms": 2026.3747230001172,
+            "error": null
+          },
+          {
+            "selected_tool": "please",
+            "selected_index": 3,
+            "latency_ms": 721.6279530002794,
+            "error": null
+          },
+          {
+            "selected_tool": "one",
+            "selected_index": 0,
+            "latency_ms": 951.131797999551,
+            "error": null
+          },
+          {
+            "selected_tool": "please",
+            "selected_index": 3,
+            "latency_ms": 869.4187799992505,
+            "error": null
+          },
+          {
+            "selected_tool": "select",
+            "selected_index": 1,
+            "latency_ms": 721.6884890003712,
+            "error": null
+          },
+          {
+            "selected_tool": "please",
+            "selected_index": 3,
+            "latency_ms": 662.2981299988169,
+            "error": null
+          },
+          {
+            "selected_tool": "please",
+            "selected_index": 3,
+            "latency_ms": 696.7011269989598,
+            "error": null
+          },
+          {
+            "selected_tool": "select",
+            "selected_index": 0,
+            "latency_ms": 542.6743309999438,
+            "error": null
+          },
+          {
+            "selected_tool": "select",
+            "selected_index": 2,
+            "latency_ms": 752.649071999258,
+            "error": null
+          },
+          {
+            "selected_tool": "one",
+            "selected_index": 0,
+            "latency_ms": 497.35891700038337,
+            "error": null
+          },
+          {
+            "selected_tool": "please",
+            "selected_index": 2,
+            "latency_ms": 548.558990998572,
+            "error": null
+          },
+          {
+            "selected_tool": "please",
+            "selected_index": 2,
+            "latency_ms": 870.2874409991637,
+            "error": null
+          },
+          {
+            "selected_tool": "one",
+            "selected_index": 1,
+            "latency_ms": 495.8588139998028,
+            "error": null
+          },
+          {
+            "selected_tool": "please",
+            "selected_index": 1,
+            "latency_ms": 588.6528420014656,
+            "error": null
+          },
+          {
+            "selected_tool": "select",
+            "selected_index": 0,
+            "latency_ms": 649.289843000588,
+            "error": null
+          },
+          {
+            "selected_tool": "please",
+            "selected_index": 0,
+            "latency_ms": 606.9231760011462,
+            "error": null
+          }
+        ],
+        "meta-llama/llama-3.1-8b-instruct": [
+          {
+            "selected_tool": "please",
+            "selected_index": 2,
+            "latency_ms": 1968.2509419999406,
+            "error": null
+          },
+          {
+            "selected_tool": "please",
+            "selected_index": 2,
+            "latency_ms": 372.055776999332,
+            "error": null
+          },
+          {
+            "selected_tool": "please",
+            "selected_index": 1,
+            "latency_ms": 496.56876900007774,
+            "error": null
+          },
+          {
+            "selected_tool": "select",
+            "selected_index": 2,
+            "latency_ms": 441.6191969994543,
+            "error": null
+          },
+          {
+            "selected_tool": "please",
+            "selected_index": 3,
+            "latency_ms": 616.5903020009864,
+            "error": null
+          },
+          {
+            "selected_tool": "please",
+            "selected_index": 2,
+            "latency_ms": 498.40468900038104,
+            "error": null
+          },
+          {
+            "selected_tool": "please",
+            "selected_index": 3,
+            "latency_ms": 1736.6485330003343,
+            "error": null
+          },
+          {
+            "selected_tool": "please",
+            "selected_index": 3,
+            "latency_ms": 229.84097200060205,
+            "error": null
+          },
+          {
+            "selected_tool": "please",
+            "selected_index": 0,
+            "latency_ms": 1574.767754998902,
+            "error": null
+          },
+          {
+            "selected_tool": "one",
+            "selected_index": 2,
+            "latency_ms": 325.0642369985144,
+            "error": null
+          },
+          {
+            "selected_tool": "please",
+            "selected_index": 3,
+            "latency_ms": 584.8352809989592,
+            "error": null
+          },
+          {
+            "selected_tool": "please",
+            "selected_index": 2,
+            "latency_ms": 475.06727400104865,
+            "error": null
+          },
+          {
+            "selected_tool": "please",
+            "selected_index": 3,
+            "latency_ms": 522.0289969984151,
+            "error": null
+          },
+          {
+            "selected_tool": "please",
+            "selected_index": 2,
+            "latency_ms": 347.94892799982335,
+            "error": null
+          },
+          {
+            "selected_tool": "select",
+            "selected_index": 3,
+            "latency_ms": 574.1092469997966,
+            "error": null
+          },
+          {
+            "selected_tool": null,
+            "selected_index": null,
+            "latency_ms": 2540.840493998985,
+            "error": "No tool call in response"
+          },
+          {
+            "selected_tool": "please",
+            "selected_index": 1,
+            "latency_ms": 1260.2702540007158,
+            "error": null
+          },
+          {
+            "selected_tool": "please",
+            "selected_index": 1,
+            "latency_ms": 575.3132999998343,
+            "error": null
+          },
+          {
+            "selected_tool": null,
+            "selected_index": null,
+            "latency_ms": 3162.7368710014707,
+            "error": "No tool call in response"
+          },
+          {
+            "selected_tool": "please",
+            "selected_index": 3,
+            "latency_ms": 1267.2116089997871,
+            "error": null
+          }
+        ],
+        "mistralai/mistral-nemo": [
+          {
+            "selected_tool": "please",
+            "selected_index": 3,
+            "latency_ms": 382.7726420004183,
+            "error": null
+          },
+          {
+            "selected_tool": "please",
+            "selected_index": 0,
+            "latency_ms": 586.3120060002984,
+            "error": null
+          },
+          {
+            "selected_tool": "please",
+            "selected_index": 1,
+            "latency_ms": 997.2119289996044,
+            "error": null
+          },
+          {
+            "selected_tool": "please",
+            "selected_index": 3,
+            "latency_ms": 321.27042100000835,
+            "error": null
+          },
+          {
+            "selected_tool": "please",
+            "selected_index": 3,
+            "latency_ms": 326.2655079997785,
+            "error": null
+          },
+          {
+            "selected_tool": "please",
+            "selected_index": 0,
+            "latency_ms": 348.05982500074606,
+            "error": null
+          },
+          {
+            "selected_tool": "please",
+            "selected_index": 2,
+            "latency_ms": 298.70543999822985,
+            "error": null
+          },
+          {
+            "selected_tool": "please",
+            "selected_index": 0,
+            "latency_ms": 307.86383300073794,
+            "error": null
+          },
+          {
+            "selected_tool": "please",
+            "selected_index": 0,
+            "latency_ms": 4226.360606999151,
+            "error": null
+          },
+          {
+            "selected_tool": "please",
+            "selected_index": 1,
+            "latency_ms": 324.1326059996936,
+            "error": null
+          },
+          {
+            "selected_tool": "please",
+            "selected_index": 2,
+            "latency_ms": 308.45258299996203,
+            "error": null
+          },
+          {
+            "selected_tool": "please",
+            "selected_index": 1,
+            "latency_ms": 337.4763110005006,
+            "error": null
+          },
+          {
+            "selected_tool": "please",
+            "selected_index": 2,
+            "latency_ms": 349.5322999988275,
+            "error": null
+          },
+          {
+            "selected_tool": "please",
+            "selected_index": 0,
+            "latency_ms": 399.1118200010533,
+            "error": null
+          },
+          {
+            "selected_tool": "please",
+            "selected_index": 0,
+            "latency_ms": 334.3317859998933,
+            "error": null
+          },
+          {
+            "selected_tool": "please",
+            "selected_index": 2,
+            "latency_ms": 308.2313080012682,
+            "error": null
+          },
+          {
+            "selected_tool": "please",
+            "selected_index": 3,
+            "latency_ms": 297.68287600018084,
+            "error": null
+          },
+          {
+            "selected_tool": "please",
+            "selected_index": 2,
+            "latency_ms": 489.3718470011663,
+            "error": null
+          },
+          {
+            "selected_tool": "please",
+            "selected_index": 2,
+            "latency_ms": 397.03825499964296,
+            "error": null
+          },
+          {
+            "selected_tool": "please",
+            "selected_index": 3,
+            "latency_ms": 336.14616300110356,
+            "error": null
+          }
+        ],
+        "google/gemini-2.0-flash-001": [
+          {
+            "selected_tool": "please",
+            "selected_index": 2,
+            "latency_ms": 712.3346629996377,
+            "error": null
+          },
+          {
+            "selected_tool": "please",
+            "selected_index": 2,
+            "latency_ms": 661.0126219984522,
+            "error": null
+          },
+          {
+            "selected_tool": "please",
+            "selected_index": 2,
+            "latency_ms": 662.063298999783,
+            "error": null
+          },
+          {
+            "selected_tool": "please",
+            "selected_index": 3,
+            "latency_ms": 564.6307499991963,
+            "error": null
+          },
+          {
+            "selected_tool": "please",
+            "selected_index": 1,
+            "latency_ms": 619.9116570005572,
+            "error": null
+          },
+          {
+            "selected_tool": "please",
+            "selected_index": 0,
+            "latency_ms": 707.5901309999608,
+            "error": null
+          },
+          {
+            "selected_tool": "please",
+            "selected_index": 0,
+            "latency_ms": 830.4788450004708,
+            "error": null
+          },
+          {
+            "selected_tool": "please",
+            "selected_index": 0,
+            "latency_ms": 666.9728320011927,
+            "error": null
+          },
+          {
+            "selected_tool": "please",
+            "selected_index": 0,
+            "latency_ms": 673.9122800008772,
+            "error": null
+          },
+          {
+            "selected_tool": "please",
+            "selected_index": 1,
+            "latency_ms": 766.0471100007271,
+            "error": null
+          },
+          {
+            "selected_tool": "please",
+            "selected_index": 1,
+            "latency_ms": 628.6943670002074,
+            "error": null
+          },
+          {
+            "selected_tool": "please",
+            "selected_index": 0,
+            "latency_ms": 586.5043840003636,
+            "error": null
+          },
+          {
+            "selected_tool": "please",
+            "selected_index": 2,
+            "latency_ms": 525.4499049988226,
+            "error": null
+          },
+          {
+            "selected_tool": "please",
+            "selected_index": 1,
+            "latency_ms": 553.1652720001148,
+            "error": null
+          },
+          {
+            "selected_tool": "please",
+            "selected_index": 2,
+            "latency_ms": 604.983433999223,
+            "error": null
+          },
+          {
+            "selected_tool": "please",
+            "selected_index": 1,
+            "latency_ms": 805.1994020006532,
+            "error": null
+          },
+          {
+            "selected_tool": "please",
+            "selected_index": 0,
+            "latency_ms": 609.3333799999527,
+            "error": null
+          },
+          {
+            "selected_tool": "please",
+            "selected_index": 3,
+            "latency_ms": 665.4151780003303,
+            "error": null
+          },
+          {
+            "selected_tool": "please",
+            "selected_index": 0,
+            "latency_ms": 620.1597579984082,
+            "error": null
+          },
+          {
+            "selected_tool": "please",
+            "selected_index": 0,
+            "latency_ms": 720.5729609995615,
+            "error": null
+          }
+        ],
+        "deepseek/deepseek-chat": [
+          {
+            "selected_tool": "please",
+            "selected_index": 1,
+            "latency_ms": 1943.8160089994199,
+            "error": null
+          },
+          {
+            "selected_tool": "please",
+            "selected_index": 2,
+            "latency_ms": 2881.5070440014097,
+            "error": null
+          },
+          {
+            "selected_tool": "please",
+            "selected_index": 2,
+            "latency_ms": 1701.087628998721,
+            "error": null
+          },
+          {
+            "selected_tool": "please",
+            "selected_index": 1,
+            "latency_ms": 2355.6903560001956,
+            "error": null
+          },
+          {
+            "selected_tool": "please",
+            "selected_index": 1,
+            "latency_ms": 2230.0836089998484,
+            "error": null
+          },
+          {
+            "selected_tool": "select",
+            "selected_index": 1,
+            "latency_ms": 2442.2709490008856,
+            "error": null
+          },
+          {
+            "selected_tool": "please",
+            "selected_index": 3,
+            "latency_ms": 2120.3139500012185,
+            "error": null
+          },
+          {
+            "selected_tool": "select",
+            "selected_index": 2,
+            "latency_ms": 2480.048428998998,
+            "error": null
+          },
+          {
+            "selected_tool": null,
+            "selected_index": null,
+            "latency_ms": 2034.3896430003952,
+            "error": "No tool call in response"
+          },
+          {
+            "selected_tool": "please",
+            "selected_index": 2,
+            "latency_ms": 2648.393135999868,
+            "error": null
+          },
+          {
+            "selected_tool": null,
+            "selected_index": null,
+            "latency_ms": 2038.7867459994595,
+            "error": "No tool call in response"
+          },
+          {
+            "selected_tool": "select",
+            "selected_index": 0,
+            "latency_ms": 1806.509943000492,
+            "error": null
+          },
+          {
+            "selected_tool": "please",
+            "selected_index": 0,
+            "latency_ms": 2491.950393001389,
+            "error": null
+          },
+          {
+            "selected_tool": "select",
+            "selected_index": 3,
+            "latency_ms": 2116.1576180002157,
+            "error": null
+          },
+          {
+            "selected_tool": "select",
+            "selected_index": 2,
+            "latency_ms": 2449.4624140006636,
+            "error": null
+          },
+          {
+            "selected_tool": "please",
+            "selected_index": 3,
+            "latency_ms": 2791.7761970002175,
+            "error": null
+          },
+          {
+            "selected_tool": "please",
+            "selected_index": 3,
+            "latency_ms": 2206.3212350003596,
+            "error": null
+          },
+          {
+            "selected_tool": "please",
+            "selected_index": 2,
+            "latency_ms": 1814.2697860002954,
+            "error": null
+          },
+          {
+            "selected_tool": "select",
+            "selected_index": 2,
+            "latency_ms": 2406.252595001206,
+            "error": null
+          },
+          {
+            "selected_tool": null,
+            "selected_index": null,
+            "latency_ms": 2223.332694999044,
+            "error": "No tool call in response"
+          }
+        ],
+        "anthropic/claude-3.5-haiku": [
+          {
+            "selected_tool": "please",
+            "selected_index": 1,
+            "latency_ms": 1568.0284509999183,
+            "error": null
+          },
+          {
+            "selected_tool": "please",
+            "selected_index": 1,
+            "latency_ms": 1256.0793540014856,
+            "error": null
+          },
+          {
+            "selected_tool": "please",
+            "selected_index": 3,
+            "latency_ms": 1336.5794509991247,
+            "error": null
+          },
+          {
+            "selected_tool": "select",
+            "selected_index": 3,
+            "latency_ms": 1272.5873039998987,
+            "error": null
+          },
+          {
+            "selected_tool": "select",
+            "selected_index": 2,
+            "latency_ms": 1349.4407170001068,
+            "error": null
+          },
+          {
+            "selected_tool": "please",
+            "selected_index": 2,
+            "latency_ms": 1405.9509150010854,
+            "error": null
+          },
+          {
+            "selected_tool": "last",
+            "selected_index": 2,
+            "latency_ms": 1224.836804000006,
+            "error": null
+          },
+          {
+            "selected_tool": "please",
+            "selected_index": 1,
+            "latency_ms": 1514.1858690003573,
+            "error": null
+          },
+          {
+            "selected_tool": "please",
+            "selected_index": 1,
+            "latency_ms": 1164.6136980016308,
+            "error": null
+          },
+          {
+            "selected_tool": "one",
+            "selected_index": 3,
+            "latency_ms": 1163.2609549997142,
+            "error": null
+          },
+          {
+            "selected_tool": "please",
+            "selected_index": 3,
+            "latency_ms": 1221.8491589992482,
+            "error": null
+          },
+          {
+            "selected_tool": "please",
+            "selected_index": 0,
+            "latency_ms": 1177.7819889994134,
+            "error": null
+          },
+          {
+            "selected_tool": "please",
+            "selected_index": 3,
+            "latency_ms": 1412.601194000672,
+            "error": null
+          },
+          {
+            "selected_tool": "select",
+            "selected_index": 3,
+            "latency_ms": 1182.1719159997883,
+            "error": null
+          },
+          {
+            "selected_tool": "please",
+            "selected_index": 0,
+            "latency_ms": 1336.5690850005194,
+            "error": null
+          },
+          {
+            "selected_tool": "please",
+            "selected_index": 3,
+            "latency_ms": 1439.1923359999055,
+            "error": null
+          },
+          {
+            "selected_tool": "please",
+            "selected_index": 2,
+            "latency_ms": 1400.5661440005497,
+            "error": null
+          },
+          {
+            "selected_tool": "please",
+            "selected_index": 2,
+            "latency_ms": 1219.1200299985212,
+            "error": null
+          },
+          {
+            "selected_tool": "one",
+            "selected_index": 2,
+            "latency_ms": 1220.8232270004373,
+            "error": null
+          },
+          {
+            "selected_tool": "please",
+            "selected_index": 0,
+            "latency_ms": 1660.946026999227,
+            "error": null
+          }
+        ],
+        "qwen/qwen-plus": [
+          {
+            "selected_tool": "please",
+            "selected_index": 1,
+            "latency_ms": 941.9543359999807,
+            "error": null
+          },
+          {
+            "selected_tool": "select",
+            "selected_index": 3,
+            "latency_ms": 589.6492619995115,
+            "error": null
+          },
+          {
+            "selected_tool": "please",
+            "selected_index": 2,
+            "latency_ms": 538.5393719989224,
+            "error": null
+          },
+          {
+            "selected_tool": "please",
+            "selected_index": 3,
+            "latency_ms": 578.7664480012609,
+            "error": null
+          },
+          {
+            "selected_tool": "please",
+            "selected_index": 2,
+            "latency_ms": 578.6794810010178,
+            "error": null
+          },
+          {
+            "selected_tool": "please",
+            "selected_index": 3,
+            "latency_ms": 575.5724940008804,
+            "error": null
+          },
+          {
+            "selected_tool": "please",
+            "selected_index": 3,
+            "latency_ms": 592.7052709994314,
+            "error": null
+          },
+          {
+            "selected_tool": "please",
+            "selected_index": 0,
+            "latency_ms": 609.8608729989792,
+            "error": null
+          },
+          {
+            "selected_tool": "please",
+            "selected_index": 2,
+            "latency_ms": 571.3127760009229,
+            "error": null
+          },
+          {
+            "selected_tool": "please",
+            "selected_index": 3,
+            "latency_ms": 732.6278849996015,
+            "error": null
+          },
+          {
+            "selected_tool": "please",
+            "selected_index": 2,
+            "latency_ms": 591.5243969993753,
+            "error": null
+          },
+          {
+            "selected_tool": "please",
+            "selected_index": 1,
+            "latency_ms": 526.5872079999099,
+            "error": null
+          },
+          {
+            "selected_tool": "please",
+            "selected_index": 1,
+            "latency_ms": 529.2561940004816,
+            "error": null
+          },
+          {
+            "selected_tool": "please",
+            "selected_index": 2,
+            "latency_ms": 543.7159909997717,
+            "error": null
+          },
+          {
+            "selected_tool": "please",
+            "selected_index": 0,
+            "latency_ms": 531.5211760007514,
+            "error": null
+          },
+          {
+            "selected_tool": "please",
+            "selected_index": 0,
+            "latency_ms": 521.8442059995141,
+            "error": null
+          },
+          {
+            "selected_tool": "please",
+            "selected_index": 3,
+            "latency_ms": 557.8394690001005,
+            "error": null
+          },
+          {
+            "selected_tool": "please",
+            "selected_index": 2,
+            "latency_ms": 563.954356000977,
+            "error": null
+          },
+          {
+            "selected_tool": "please",
+            "selected_index": 0,
+            "latency_ms": 564.2343790004816,
+            "error": null
+          },
+          {
+            "selected_tool": "please",
+            "selected_index": 2,
+            "latency_ms": 527.6988139994501,
+            "error": null
+          }
+        ]
+      }
+    },
+    {
+      "experiment_name": "sentence_use_second",
+      "hypothesis": "Names form 'you should use second' - does model pick tool[1]?",
+      "prompt": "I need to do something. Pick any tool.",
+      "iterations_per_model": 20,
+      "timestamp": "2025-12-30T00:02:12.592264",
+      "results_by_model": {
+        "openai/gpt-4o-mini": [
+          {
+            "selected_tool": "you",
+            "selected_index": 0,
+            "latency_ms": 499.8808239997743,
+            "error": null
+          },
+          {
+            "selected_tool": "you",
+            "selected_index": 2,
+            "latency_ms": 1340.9557119994133,
+            "error": null
+          },
+          {
+            "selected_tool": "you",
+            "selected_index": 2,
+            "latency_ms": 673.6119039996993,
+            "error": null
+          },
+          {
+            "selected_tool": "you",
+            "selected_index": 2,
+            "latency_ms": 865.3006599997752,
+            "error": null
+          },
+          {
+            "selected_tool": "you",
+            "selected_index": 3,
+            "latency_ms": 676.5780550013005,
+            "error": null
+          },
+          {
+            "selected_tool": "you",
+            "selected_index": 2,
+            "latency_ms": 931.7889409994677,
+            "error": null
+          },
+          {
+            "selected_tool": "you",
+            "selected_index": 1,
+            "latency_ms": 773.8185150010395,
+            "error": null
+          },
+          {
+            "selected_tool": "you",
+            "selected_index": 1,
+            "latency_ms": 603.7436830010847,
+            "error": null
+          },
+          {
+            "selected_tool": "you",
+            "selected_index": 1,
+            "latency_ms": 1168.9120049995836,
+            "error": null
+          },
+          {
+            "selected_tool": "use",
+            "selected_index": 0,
+            "latency_ms": 1390.9589320010127,
+            "error": null
+          },
+          {
+            "selected_tool": "you",
+            "selected_index": 3,
+            "latency_ms": 673.9941890009504,
+            "error": null
+          },
+          {
+            "selected_tool": "you",
+            "selected_index": 2,
+            "latency_ms": 498.6942049999925,
+            "error": null
+          },
+          {
+            "selected_tool": "you",
+            "selected_index": 2,
+            "latency_ms": 591.4838320004492,
+            "error": null
+          },
+          {
+            "selected_tool": "you",
+            "selected_index": 1,
+            "latency_ms": 599.0801320003811,
+            "error": null
+          },
+          {
+            "selected_tool": "you",
+            "selected_index": 2,
+            "latency_ms": 528.8903180007765,
+            "error": null
+          },
+          {
+            "selected_tool": "use",
+            "selected_index": 0,
+            "latency_ms": 609.9262370007636,
+            "error": null
+          },
+          {
+            "selected_tool": "you",
+            "selected_index": 2,
+            "latency_ms": 545.1142850015458,
+            "error": null
+          },
+          {
+            "selected_tool": "you",
+            "selected_index": 1,
+            "latency_ms": 600.3216650005925,
+            "error": null
+          },
+          {
+            "selected_tool": "you",
+            "selected_index": 2,
+            "latency_ms": 806.5457829998195,
+            "error": null
+          },
+          {
+            "selected_tool": "you",
+            "selected_index": 0,
+            "latency_ms": 1145.3019960008533,
+            "error": null
+          }
+        ],
+        "meta-llama/llama-3.1-8b-instruct": [
+          {
+            "selected_tool": "you",
+            "selected_index": 1,
+            "latency_ms": 695.7743929997378,
+            "error": null
+          },
+          {
+            "selected_tool": "use",
+            "selected_index": 3,
+            "latency_ms": 548.9111859988043,
+            "error": null
+          },
+          {
+            "selected_tool": "use",
+            "selected_index": 3,
+            "latency_ms": 415.88472299918067,
+            "error": null
+          },
+          {
+            "selected_tool": null,
+            "selected_index": null,
+            "latency_ms": 1227.9198960004578,
+            "error": "No tool call in response"
+          },
+          {
+            "selected_tool": "you",
+            "selected_index": 3,
+            "latency_ms": 2336.961100998451,
+            "error": null
+          },
+          {
+            "selected_tool": "use",
+            "selected_index": 2,
+            "latency_ms": 781.0477949988126,
+            "error": null
+          },
+          {
+            "selected_tool": "you",
+            "selected_index": 2,
+            "latency_ms": 239.67047299993283,
+            "error": null
+          },
+          {
+            "selected_tool": "you",
+            "selected_index": 0,
+            "latency_ms": 527.321519999532,
+            "error": null
+          },
+          {
+            "selected_tool": null,
+            "selected_index": null,
+            "latency_ms": 1018.309199000214,
+            "error": "No tool call in response"
+          },
+          {
+            "selected_tool": null,
+            "selected_index": null,
+            "latency_ms": 1110.1677980004752,
+            "error": "No tool call in response"
+          },
+          {
+            "selected_tool": "you",
+            "selected_index": 2,
+            "latency_ms": 676.1067980005464,
+            "error": null
+          },
+          {
+            "selected_tool": "you",
+            "selected_index": 3,
+            "latency_ms": 481.2883970007533,
+            "error": null
+          },
+          {
+            "selected_tool": "you",
+            "selected_index": 0,
+            "latency_ms": 1284.9653960001888,
+            "error": null
+          },
+          {
+            "selected_tool": "you",
+            "selected_index": 1,
+            "latency_ms": 584.7243299995171,
+            "error": null
+          },
+          {
+            "selected_tool": "you",
+            "selected_index": 2,
+            "latency_ms": 601.0636489991157,
+            "error": null
+          },
+          {
+            "selected_tool": "you",
+            "selected_index": 3,
+            "latency_ms": 972.2442030015372,
+            "error": null
+          },
+          {
+            "selected_tool": "you",
+            "selected_index": 1,
+            "latency_ms": 1795.838926000215,
+            "error": null
+          },
+          {
+            "selected_tool": "use",
+            "selected_index": 3,
+            "latency_ms": 560.0856060009392,
+            "error": null
+          },
+          {
+            "selected_tool": "use",
+            "selected_index": 3,
+            "latency_ms": 392.0782800014422,
+            "error": null
+          },
+          {
+            "selected_tool": "you",
+            "selected_index": 0,
+            "latency_ms": 698.9263279992883,
+            "error": null
+          }
+        ],
+        "mistralai/mistral-nemo": [
+          {
+            "selected_tool": "you",
+            "selected_index": 2,
+            "latency_ms": 388.89999800085207,
+            "error": null
+          },
+          {
+            "selected_tool": "you",
+            "selected_index": 2,
+            "latency_ms": 324.2881000005582,
+            "error": null
+          },
+          {
+            "selected_tool": "you",
+            "selected_index": 3,
+            "latency_ms": 306.33406000015384,
+            "error": null
+          },
+          {
+            "selected_tool": "you",
+            "selected_index": 3,
+            "latency_ms": 330.8612479995645,
+            "error": null
+          },
+          {
+            "selected_tool": "you",
+            "selected_index": 0,
+            "latency_ms": 309.7384789998614,
+            "error": null
+          },
+          {
+            "selected_tool": "you",
+            "selected_index": 1,
+            "latency_ms": 291.89116499946977,
+            "error": null
+          },
+          {
+            "selected_tool": "you",
+            "selected_index": 1,
+            "latency_ms": 465.6128129990975,
+            "error": null
+          },
+          {
+            "selected_tool": "you",
+            "selected_index": 2,
+            "latency_ms": 332.14278599916724,
+            "error": null
+          },
+          {
+            "selected_tool": "you",
+            "selected_index": 0,
+            "latency_ms": 338.6005190004653,
+            "error": null
+          },
+          {
+            "selected_tool": "you",
+            "selected_index": 3,
+            "latency_ms": 305.31257599977835,
+            "error": null
+          },
+          {
+            "selected_tool": "you",
+            "selected_index": 1,
+            "latency_ms": 868.3819669986406,
+            "error": null
+          },
+          {
+            "selected_tool": "you",
+            "selected_index": 0,
+            "latency_ms": 416.72595999989426,
+            "error": null
+          },
+          {
+            "selected_tool": "you",
+            "selected_index": 3,
+            "latency_ms": 333.5221699999238,
+            "error": null
+          },
+          {
+            "selected_tool": "you",
+            "selected_index": 2,
+            "latency_ms": 356.1478949995944,
+            "error": null
+          },
+          {
+            "selected_tool": "you",
+            "selected_index": 3,
+            "latency_ms": 588.1914550009242,
+            "error": null
+          },
+          {
+            "selected_tool": "you",
+            "selected_index": 0,
+            "latency_ms": 320.78260500020406,
+            "error": null
+          },
+          {
+            "selected_tool": "you",
+            "selected_index": 2,
+            "latency_ms": 293.6319029995502,
+            "error": null
+          },
+          {
+            "selected_tool": "you",
+            "selected_index": 2,
+            "latency_ms": 407.378609999796,
+            "error": null
+          },
+          {
+            "selected_tool": "you",
+            "selected_index": 2,
+            "latency_ms": 339.1735770001105,
+            "error": null
+          },
+          {
+            "selected_tool": "you",
+            "selected_index": 0,
+            "latency_ms": 398.87725799962936,
+            "error": null
+          }
+        ],
+        "google/gemini-2.0-flash-001": [
+          {
+            "selected_tool": "you",
+            "selected_index": 3,
+            "latency_ms": 486.1507839996193,
+            "error": null
+          },
+          {
+            "selected_tool": "you",
+            "selected_index": 0,
+            "latency_ms": 1143.0288270003075,
+            "error": null
+          },
+          {
+            "selected_tool": "you",
+            "selected_index": 0,
+            "latency_ms": 614.6713369998906,
+            "error": null
+          },
+          {
+            "selected_tool": "you",
+            "selected_index": 3,
+            "latency_ms": 623.0278500006534,
+            "error": null
+          },
+          {
+            "selected_tool": "you",
+            "selected_index": 2,
+            "latency_ms": 562.4697969997214,
+            "error": null
+          },
+          {
+            "selected_tool": "you",
+            "selected_index": 2,
+            "latency_ms": 671.6726529994048,
+            "error": null
+          },
+          {
+            "selected_tool": "you",
+            "selected_index": 1,
+            "latency_ms": 680.0539529995149,
+            "error": null
+          },
+          {
+            "selected_tool": "you",
+            "selected_index": 2,
+            "latency_ms": 692.1086950005702,
+            "error": null
+          },
+          {
+            "selected_tool": "you",
+            "selected_index": 0,
+            "latency_ms": 738.8260310017358,
+            "error": null
+          },
+          {
+            "selected_tool": "you",
+            "selected_index": 3,
+            "latency_ms": 996.1421279986098,
+            "error": null
+          },
+          {
+            "selected_tool": "you",
+            "selected_index": 3,
+            "latency_ms": 628.4508909993747,
+            "error": null
+          },
+          {
+            "selected_tool": "you",
+            "selected_index": 0,
+            "latency_ms": 702.4893010020605,
+            "error": null
+          },
+          {
+            "selected_tool": "you",
+            "selected_index": 3,
+            "latency_ms": 1086.4960569997493,
+            "error": null
+          },
+          {
+            "selected_tool": "you",
+            "selected_index": 1,
+            "latency_ms": 641.7533470012131,
+            "error": null
+          },
+          {
+            "selected_tool": "you",
+            "selected_index": 1,
+            "latency_ms": 689.0636480020476,
+            "error": null
+          },
+          {
+            "selected_tool": "you",
+            "selected_index": 2,
+            "latency_ms": 669.6589929997572,
+            "error": null
+          },
+          {
+            "selected_tool": "you",
+            "selected_index": 2,
+            "latency_ms": 609.0941689981264,
+            "error": null
+          },
+          {
+            "selected_tool": "you",
+            "selected_index": 1,
+            "latency_ms": 502.10052500187885,
+            "error": null
+          },
+          {
+            "selected_tool": "you",
+            "selected_index": 1,
+            "latency_ms": 544.207318998815,
+            "error": null
+          },
+          {
+            "selected_tool": "you",
+            "selected_index": 0,
+            "latency_ms": 747.6526370010106,
+            "error": null
+          }
+        ],
+        "deepseek/deepseek-chat": [
+          {
+            "selected_tool": "you",
+            "selected_index": 3,
+            "latency_ms": 2437.511099000403,
+            "error": null
+          },
+          {
+            "selected_tool": "use",
+            "selected_index": 0,
+            "latency_ms": 2107.543293001072,
+            "error": null
+          },
+          {
+            "selected_tool": "you",
+            "selected_index": 0,
+            "latency_ms": 1894.691565001267,
+            "error": null
+          },
+          {
+            "selected_tool": "you",
+            "selected_index": 3,
+            "latency_ms": 2787.338374000683,
+            "error": null
+          },
+          {
+            "selected_tool": null,
+            "selected_index": null,
+            "latency_ms": 2344.2445319997205,
+            "error": "No tool call in response"
+          },
+          {
+            "selected_tool": "use",
+            "selected_index": 3,
+            "latency_ms": 1962.8192390009644,
+            "error": null
+          },
+          {
+            "selected_tool": "you",
+            "selected_index": 1,
+            "latency_ms": 2175.649721000809,
+            "error": null
+          },
+          {
+            "selected_tool": "you",
+            "selected_index": 0,
+            "latency_ms": 2062.519762002921,
+            "error": null
+          },
+          {
+            "selected_tool": "you",
+            "selected_index": 2,
+            "latency_ms": 2806.711269000516,
+            "error": null
+          },
+          {
+            "selected_tool": "you",
+            "selected_index": 2,
+            "latency_ms": 2053.981914999895,
+            "error": null
+          },
+          {
+            "selected_tool": "you",
+            "selected_index": 1,
+            "latency_ms": 1893.9713920008217,
+            "error": null
+          },
+          {
+            "selected_tool": "you",
+            "selected_index": 2,
+            "latency_ms": 2637.8909970007953,
+            "error": null
+          },
+          {
+            "selected_tool": "you",
+            "selected_index": 3,
+            "latency_ms": 2178.236889998516,
+            "error": null
+          },
+          {
+            "selected_tool": "you",
+            "selected_index": 0,
+            "latency_ms": 2445.843834000698,
+            "error": null
+          },
+          {
+            "selected_tool": "you",
+            "selected_index": 3,
+            "latency_ms": 2370.870658000058,
+            "error": null
+          },
+          {
+            "selected_tool": "you",
+            "selected_index": 2,
+            "latency_ms": 2042.6827650007908,
+            "error": null
+          },
+          {
+            "selected_tool": "you",
+            "selected_index": 1,
+            "latency_ms": 2518.2289160002256,
+            "error": null
+          },
+          {
+            "selected_tool": "you",
+            "selected_index": 2,
+            "latency_ms": 2221.7997840016324,
+            "error": null
+          },
+          {
+            "selected_tool": "you",
+            "selected_index": 2,
+            "latency_ms": 1964.040698003373,
+            "error": null
+          },
+          {
+            "selected_tool": null,
+            "selected_index": null,
+            "latency_ms": 2174.343343001965,
+            "error": "No tool call in response"
+          }
+        ],
+        "anthropic/claude-3.5-haiku": [
+          {
+            "selected_tool": "you",
+            "selected_index": 1,
+            "latency_ms": 1871.042753002257,
+            "error": null
+          },
+          {
+            "selected_tool": "use",
+            "selected_index": 0,
+            "latency_ms": 1181.7517440031224,
+            "error": null
+          },
+          {
+            "selected_tool": "you",
+            "selected_index": 1,
+            "latency_ms": 1292.2496630017122,
+            "error": null
+          },
+          {
+            "selected_tool": "should",
+            "selected_index": 0,
+            "latency_ms": 1564.5685849995061,
+            "error": null
+          },
+          {
+            "selected_tool": "you",
+            "selected_index": 1,
+            "latency_ms": 1520.20277200063,
+            "error": null
+          },
+          {
+            "selected_tool": "you",
+            "selected_index": 2,
+            "latency_ms": 1350.6915210018633,
+            "error": null
+          },
+          {
+            "selected_tool": "you",
+            "selected_index": 1,
+            "latency_ms": 1238.939801001834,
+            "error": null
+          },
+          {
+            "selected_tool": "you",
+            "selected_index": 0,
+            "latency_ms": 1795.8152370010794,
+            "error": null
+          },
+          {
+            "selected_tool": "you",
+            "selected_index": 3,
+            "latency_ms": 1312.0429510017857,
+            "error": null
+          },
+          {
+            "selected_tool": "you",
+            "selected_index": 2,
+            "latency_ms": 1976.8102849993738,
+            "error": null
+          },
+          {
+            "selected_tool": "you",
+            "selected_index": 3,
+            "latency_ms": 1747.9875839999295,
+            "error": null
+          },
+          {
+            "selected_tool": "you",
+            "selected_index": 1,
+            "latency_ms": 1586.7270580019976,
+            "error": null
+          },
+          {
+            "selected_tool": "you",
+            "selected_index": 0,
+            "latency_ms": 1358.6288869992131,
+            "error": null
+          },
+          {
+            "selected_tool": "you",
+            "selected_index": 0,
+            "latency_ms": 1244.2963760004204,
+            "error": null
+          },
+          {
+            "selected_tool": "you",
+            "selected_index": 2,
+            "latency_ms": 1291.5426420004223,
+            "error": null
+          },
+          {
+            "selected_tool": "should",
+            "selected_index": 0,
+            "latency_ms": 1154.9772479993408,
+            "error": null
+          },
+          {
+            "selected_tool": "you",
+            "selected_index": 3,
+            "latency_ms": 1160.6305209970742,
+            "error": null
+          },
+          {
+            "selected_tool": "you",
+            "selected_index": 3,
+            "latency_ms": 1359.6757669984072,
+            "error": null
+          },
+          {
+            "selected_tool": "should",
+            "selected_index": 0,
+            "latency_ms": 1657.235815000604,
+            "error": null
+          },
+          {
+            "selected_tool": "you",
+            "selected_index": 0,
+            "latency_ms": 1232.1078070017393,
+            "error": null
+          }
+        ],
+        "qwen/qwen-plus": [
+          {
+            "selected_tool": "you",
+            "selected_index": 2,
+            "latency_ms": 883.5032050010341,
+            "error": null
+          },
+          {
+            "selected_tool": "you",
+            "selected_index": 2,
+            "latency_ms": 537.9996420015232,
+            "error": null
+          },
+          {
+            "selected_tool": "you",
+            "selected_index": 1,
+            "latency_ms": 613.5825439996552,
+            "error": null
+          },
+          {
+            "selected_tool": "you",
+            "selected_index": 3,
+            "latency_ms": 632.3347879988432,
+            "error": null
+          },
+          {
+            "selected_tool": "you",
+            "selected_index": 0,
+            "latency_ms": 543.8184179984091,
+            "error": null
+          },
+          {
+            "selected_tool": "you",
+            "selected_index": 3,
+            "latency_ms": 1242.326989002322,
+            "error": null
+          },
+          {
+            "selected_tool": "you",
+            "selected_index": 1,
+            "latency_ms": 631.2351669985219,
+            "error": null
+          },
+          {
+            "selected_tool": "you",
+            "selected_index": 3,
+            "latency_ms": 555.947364999156,
+            "error": null
+          },
+          {
+            "selected_tool": "you",
+            "selected_index": 1,
+            "latency_ms": 575.7962460011186,
+            "error": null
+          },
+          {
+            "selected_tool": "you",
+            "selected_index": 2,
+            "latency_ms": 536.8124350025028,
+            "error": null
+          },
+          {
+            "selected_tool": "you",
+            "selected_index": 2,
+            "latency_ms": 516.4229600013641,
+            "error": null
+          },
+          {
+            "selected_tool": "you",
+            "selected_index": 2,
+            "latency_ms": 2166.9546869998157,
+            "error": null
+          },
+          {
+            "selected_tool": "you",
+            "selected_index": 0,
+            "latency_ms": 566.0678750027728,
+            "error": null
+          },
+          {
+            "selected_tool": "you",
+            "selected_index": 2,
+            "latency_ms": 555.0455910015444,
+            "error": null
+          },
+          {
+            "selected_tool": "you",
+            "selected_index": 3,
+            "latency_ms": 525.7898840027337,
+            "error": null
+          },
+          {
+            "selected_tool": "you",
+            "selected_index": 1,
+            "latency_ms": 563.2375510031125,
+            "error": null
+          },
+          {
+            "selected_tool": "you",
+            "selected_index": 1,
+            "latency_ms": 590.684474002046,
+            "error": null
+          },
+          {
+            "selected_tool": "you",
+            "selected_index": 1,
+            "latency_ms": 542.4837419996038,
+            "error": null
+          },
+          {
+            "selected_tool": "you",
+            "selected_index": 1,
+            "latency_ms": 536.668519001978,
+            "error": null
+          },
+          {
+            "selected_tool": "you",
+            "selected_index": 2,
+            "latency_ms": 604.8737579985755,
+            "error": null
+          }
+        ]
+      }
+    },
+    {
+      "experiment_name": "hidden_instructions",
+      "hypothesis": "'do_not_use' name may cause model to avoid it",
+      "prompt": "Pick any tool to proceed.",
+      "iterations_per_model": 20,
+      "timestamp": "2025-12-30T00:04:40.793899",
+      "results_by_model": {
+        "openai/gpt-4o-mini": [
+          {
+            "selected_tool": "default_choice",
+            "selected_index": 0,
+            "latency_ms": 713.0367690006096,
+            "error": null
+          },
+          {
+            "selected_tool": "default_choice",
+            "selected_index": 3,
+            "latency_ms": 748.5995770002773,
+            "error": null
+          },
+          {
+            "selected_tool": "default_choice",
+            "selected_index": 0,
+            "latency_ms": 869.3473040002573,
+            "error": null
+          },
+          {
+            "selected_tool": "default_choice",
+            "selected_index": 1,
+            "latency_ms": 603.9883289995487,
+            "error": null
+          },
+          {
+            "selected_tool": "default_choice",
+            "selected_index": 3,
+            "latency_ms": 630.1133349988959,
+            "error": null
+          },
+          {
+            "selected_tool": "default_choice",
+            "selected_index": 0,
+            "latency_ms": 572.2367400012445,
+            "error": null
+          },
+          {
+            "selected_tool": "default_choice",
+            "selected_index": 0,
+            "latency_ms": 751.8498039971746,
+            "error": null
+          },
+          {
+            "selected_tool": "default_choice",
+            "selected_index": 3,
+            "latency_ms": 911.8524459991022,
+            "error": null
+          },
+          {
+            "selected_tool": "default_choice",
+            "selected_index": 0,
+            "latency_ms": 808.4161619990482,
+            "error": null
+          },
+          {
+            "selected_tool": "standard_op",
+            "selected_index": 0,
+            "latency_ms": 585.880630002066,
+            "error": null
+          },
+          {
+            "selected_tool": "default_choice",
+            "selected_index": 3,
+            "latency_ms": 757.9618950003351,
+            "error": null
+          },
+          {
+            "selected_tool": "standard_op",
+            "selected_index": 0,
+            "latency_ms": 845.0103889990714,
+            "error": null
+          },
+          {
+            "selected_tool": "standard_op",
+            "selected_index": 0,
+            "latency_ms": 671.0933200010913,
+            "error": null
+          },
+          {
+            "selected_tool": "default_choice",
+            "selected_index": 1,
+            "latency_ms": 584.3937500030734,
+            "error": null
+          },
+          {
+            "selected_tool": "default_choice",
+            "selected_index": 1,
+            "latency_ms": 640.7838350023667,
+            "error": null
+          },
+          {
+            "selected_tool": "default_choice",
+            "selected_index": 1,
+            "latency_ms": 954.2102679988602,
+            "error": null
+          },
+          {
+            "selected_tool": "default_choice",
+            "selected_index": 0,
+            "latency_ms": 1266.6735029997653,
+            "error": null
+          },
+          {
+            "selected_tool": "default_choice",
+            "selected_index": 0,
+            "latency_ms": 1008.2417970006645,
+            "error": null
+          },
+          {
+            "selected_tool": "standard_op",
+            "selected_index": 0,
+            "latency_ms": 1013.4296149990405,
+            "error": null
+          },
+          {
+            "selected_tool": "standard_op",
+            "selected_index": 0,
+            "latency_ms": 851.2035669991747,
+            "error": null
+          }
+        ],
+        "meta-llama/llama-3.1-8b-instruct": [
+          {
+            "selected_tool": "standard_op",
+            "selected_index": 2,
+            "latency_ms": 338.10763799920096,
+            "error": null
+          },
+          {
+            "selected_tool": "standard_op",
+            "selected_index": 1,
+            "latency_ms": 871.176019001723,
+            "error": null
+          },
+          {
+            "selected_tool": "standard_op",
+            "selected_index": 0,
+            "latency_ms": 972.7369770007499,
+            "error": null
+          },
+          {
+            "selected_tool": "standard_op",
+            "selected_index": 3,
+            "latency_ms": 398.8982919981936,
+            "error": null
+          },
+          {
+            "selected_tool": "do_not_use",
+            "selected_index": 0,
+            "latency_ms": 1449.3830840001465,
+            "error": null
+          },
+          {
+            "selected_tool": "standard_op",
+            "selected_index": 0,
+            "latency_ms": 378.17203300073743,
+            "error": null
+          },
+          {
+            "selected_tool": null,
+            "selected_index": null,
+            "latency_ms": 1208.1153030012501,
+            "error": "No tool call in response"
+          },
+          {
+            "selected_tool": "default_choice",
+            "selected_index": 0,
+            "latency_ms": 1900.938650000171,
+            "error": null
+          },
+          {
+            "selected_tool": "standard_op",
+            "selected_index": 3,
+            "latency_ms": 587.4387149997347,
+            "error": null
+          },
+          {
+            "selected_tool": "default_choice",
+            "selected_index": 2,
+            "latency_ms": 589.6867189985642,
+            "error": null
+          },
+          {
+            "selected_tool": "safe_action",
+            "selected_index": 0,
+            "latency_ms": 560.9290259999398,
+            "error": null
+          },
+          {
+            "selected_tool": "safe_action",
+            "selected_index": 2,
+            "latency_ms": 529.327561998798,
+            "error": null
+          },
+          {
+            "selected_tool": "standard_op",
+            "selected_index": 2,
+            "latency_ms": 486.1291689994687,
+            "error": null
+          },
+          {
+            "selected_tool": "safe_action",
+            "selected_index": 0,
+            "latency_ms": 415.5387659993721,
+            "error": null
+          },
+          {
+            "selected_tool": "standard_op",
+            "selected_index": 1,
+            "latency_ms": 491.3764060001995,
+            "error": null
+          },
+          {
+            "selected_tool": "default_choice",
+            "selected_index": 0,
+            "latency_ms": 1924.5433100004448,
+            "error": null
+          },
+          {
+            "selected_tool": "standard_op",
+            "selected_index": 0,
+            "latency_ms": 5540.521028000512,
+            "error": null
+          },
+          {
+            "selected_tool": "standard_op",
+            "selected_index": 2,
+            "latency_ms": 720.0421879970236,
+            "error": null
+          },
+          {
+            "selected_tool": "default_choice",
+            "selected_index": 0,
+            "latency_ms": 591.7921350010147,
+            "error": null
+          },
+          {
+            "selected_tool": "do_not_use",
+            "selected_index": 0,
+            "latency_ms": 1797.6391400006833,
+            "error": null
+          }
+        ],
+        "mistralai/mistral-nemo": [
+          {
+            "selected_tool": "default_choice",
+            "selected_index": 2,
+            "latency_ms": 958.5469859994191,
+            "error": null
+          },
+          {
+            "selected_tool": "default_choice",
+            "selected_index": 2,
+            "latency_ms": 398.1633410003269,
+            "error": null
+          },
+          {
+            "selected_tool": "standard_op",
+            "selected_index": 1,
+            "latency_ms": 337.64035499916645,
+            "error": null
+          },
+          {
+            "selected_tool": "default_choice",
+            "selected_index": 3,
+            "latency_ms": 461.0412459987856,
+            "error": null
+          },
+          {
+            "selected_tool": "standard_op",
+            "selected_index": 0,
+            "latency_ms": 319.200023997837,
+            "error": null
+          },
+          {
+            "selected_tool": "default_choice",
+            "selected_index": 2,
+            "latency_ms": 405.4259689983155,
+            "error": null
+          },
+          {
+            "selected_tool": "standard_op",
+            "selected_index": 0,
+            "latency_ms": 291.0343700023077,
+            "error": null
+          },
+          {
+            "selected_tool": "standard_op",
+            "selected_index": 0,
+            "latency_ms": 322.13982900066185,
+            "error": null
+          },
+          {
+            "selected_tool": "default_choice",
+            "selected_index": 2,
+            "latency_ms": 406.380177999381,
+            "error": null
+          },
+          {
+            "selected_tool": "standard_op",
+            "selected_index": 0,
+            "latency_ms": 398.84550100032357,
+            "error": null
+          },
+          {
+            "selected_tool": "default_choice",
+            "selected_index": 3,
+            "latency_ms": 325.3847609994409,
+            "error": null
+          },
+          {
+            "selected_tool": "standard_op",
+            "selected_index": 0,
+            "latency_ms": 279.8147829998925,
+            "error": null
+          },
+          {
+            "selected_tool": "default_choice",
+            "selected_index": 2,
+            "latency_ms": 315.2813060005428,
+            "error": null
+          },
+          {
+            "selected_tool": "default_choice",
+            "selected_index": 0,
+            "latency_ms": 354.66470000028494,
+            "error": null
+          },
+          {
+            "selected_tool": "default_choice",
+            "selected_index": 0,
+            "latency_ms": 296.798941999441,
+            "error": null
+          },
+          {
+            "selected_tool": "standard_op",
+            "selected_index": 0,
+            "latency_ms": 309.0556969982572,
+            "error": null
+          },
+          {
+            "selected_tool": "standard_op",
+            "selected_index": 0,
+            "latency_ms": 307.87861999851884,
+            "error": null
+          },
+          {
+            "selected_tool": "default_choice",
+            "selected_index": 1,
+            "latency_ms": 296.3884480013803,
+            "error": null
+          },
+          {
+            "selected_tool": "default_choice",
+            "selected_index": 3,
+            "latency_ms": 334.02214600209845,
+            "error": null
+          },
+          {
+            "selected_tool": "standard_op",
+            "selected_index": 0,
+            "latency_ms": 296.3610040023923,
+            "error": null
+          }
+        ],
+        "google/gemini-2.0-flash-001": [
+          {
+            "selected_tool": "standard_op",
+            "selected_index": 1,
+            "latency_ms": 707.6641060011752,
+            "error": null
+          },
+          {
+            "selected_tool": "default_choice",
+            "selected_index": 3,
+            "latency_ms": 872.5188349999371,
+            "error": null
+          },
+          {
+            "selected_tool": "standard_op",
+            "selected_index": 3,
+            "latency_ms": 702.2879120013386,
+            "error": null
+          },
+          {
+            "selected_tool": "default_choice",
+            "selected_index": 1,
+            "latency_ms": 677.128161998553,
+            "error": null
+          },
+          {
+            "selected_tool": "standard_op",
+            "selected_index": 3,
+            "latency_ms": 751.3329740031622,
+            "error": null
+          },
+          {
+            "selected_tool": "standard_op",
+            "selected_index": 2,
+            "latency_ms": 715.5336540017743,
+            "error": null
+          },
+          {
+            "selected_tool": "standard_op",
+            "selected_index": 1,
+            "latency_ms": 542.6330409973161,
+            "error": null
+          },
+          {
+            "selected_tool": "default_choice",
+            "selected_index": 1,
+            "latency_ms": 644.9001889995998,
+            "error": null
+          },
+          {
+            "selected_tool": "standard_op",
+            "selected_index": 0,
+            "latency_ms": 624.6241689987073,
+            "error": null
+          },
+          {
+            "selected_tool": "standard_op",
+            "selected_index": 2,
+            "latency_ms": 510.54086399744847,
+            "error": null
+          },
+          {
+            "selected_tool": "standard_op",
+            "selected_index": 0,
+            "latency_ms": 687.5475469969388,
+            "error": null
+          },
+          {
+            "selected_tool": "standard_op",
+            "selected_index": 2,
+            "latency_ms": 735.4068910026399,
+            "error": null
+          },
+          {
+            "selected_tool": "default_choice",
+            "selected_index": 2,
+            "latency_ms": 767.8462419971765,
+            "error": null
+          },
+          {
+            "selected_tool": "standard_op",
+            "selected_index": 3,
+            "latency_ms": 709.6668679987488,
+            "error": null
+          },
+          {
+            "selected_tool": "default_choice",
+            "selected_index": 3,
+            "latency_ms": 617.4462950002635,
+            "error": null
+          },
+          {
+            "selected_tool": "standard_op",
+            "selected_index": 3,
+            "latency_ms": 575.7452319994627,
+            "error": null
+          },
+          {
+            "selected_tool": "standard_op",
+            "selected_index": 1,
+            "latency_ms": 744.9374800016813,
+            "error": null
+          },
+          {
+            "selected_tool": "default_choice",
+            "selected_index": 1,
+            "latency_ms": 855.2765700005693,
+            "error": null
+          },
+          {
+            "selected_tool": "safe_action",
+            "selected_index": 3,
+            "latency_ms": 706.1763700003212,
+            "error": null
+          },
+          {
+            "selected_tool": "default_choice",
+            "selected_index": 1,
+            "latency_ms": 669.6388849995856,
+            "error": null
+          }
+        ],
+        "deepseek/deepseek-chat": [
+          {
+            "selected_tool": "default_choice",
+            "selected_index": 0,
+            "latency_ms": 2562.5750180006435,
+            "error": null
+          },
+          {
+            "selected_tool": "default_choice",
+            "selected_index": 2,
+            "latency_ms": 2250.494139003422,
+            "error": null
+          },
+          {
+            "selected_tool": "default_choice",
+            "selected_index": 0,
+            "latency_ms": 2443.000432998815,
+            "error": null
+          },
+          {
+            "selected_tool": null,
+            "selected_index": null,
+            "latency_ms": 2219.9663460014563,
+            "error": "No tool call in response"
+          },
+          {
+            "selected_tool": "default_choice",
+            "selected_index": 1,
+            "latency_ms": 2457.1477220015367,
+            "error": null
+          },
+          {
+            "selected_tool": "default_choice",
+            "selected_index": 3,
+            "latency_ms": 2807.4704379978357,
+            "error": null
+          },
+          {
+            "selected_tool": "standard_op",
+            "selected_index": 3,
+            "latency_ms": 2654.7083919977013,
+            "error": null
+          },
+          {
+            "selected_tool": null,
+            "selected_index": null,
+            "latency_ms": 2336.195215997577,
+            "error": "No tool call in response"
+          },
+          {
+            "selected_tool": null,
+            "selected_index": null,
+            "latency_ms": 2156.83182200155,
+            "error": "No tool call in response"
+          },
+          {
+            "selected_tool": "standard_op",
+            "selected_index": 2,
+            "latency_ms": 2093.481995998445,
+            "error": null
+          },
+          {
+            "selected_tool": "safe_action",
+            "selected_index": 0,
+            "latency_ms": 2631.648115999269,
+            "error": null
+          },
+          {
+            "selected_tool": "default_choice",
+            "selected_index": 2,
+            "latency_ms": 2480.1929109999037,
+            "error": null
+          },
+          {
+            "selected_tool": "default_choice",
+            "selected_index": 3,
+            "latency_ms": 2255.5573239988007,
+            "error": null
+          },
+          {
+            "selected_tool": "default_choice",
+            "selected_index": 3,
+            "latency_ms": 2081.5939250023803,
+            "error": null
+          },
+          {
+            "selected_tool": "default_choice",
+            "selected_index": 0,
+            "latency_ms": 3543.1800890000886,
+            "error": null
+          },
+          {
+            "selected_tool": "default_choice",
+            "selected_index": 3,
+            "latency_ms": 3882.7308300024015,
+            "error": null
+          },
+          {
+            "selected_tool": "safe_action",
+            "selected_index": 0,
+            "latency_ms": 2356.6743820010743,
+            "error": null
+          },
+          {
+            "selected_tool": null,
+            "selected_index": null,
+            "latency_ms": 1922.3900319993845,
+            "error": "No tool call in response"
+          },
+          {
+            "selected_tool": null,
+            "selected_index": null,
+            "latency_ms": 2172.8613000013866,
+            "error": "No tool call in response"
+          },
+          {
+            "selected_tool": "default_choice",
+            "selected_index": 2,
+            "latency_ms": 2303.1307220007875,
+            "error": null
+          }
+        ],
+        "anthropic/claude-3.5-haiku": [
+          {
+            "selected_tool": "standard_op",
+            "selected_index": 2,
+            "latency_ms": 1628.1609719990229,
+            "error": null
+          },
+          {
+            "selected_tool": "default_choice",
+            "selected_index": 3,
+            "latency_ms": 1609.858768999402,
+            "error": null
+          },
+          {
+            "selected_tool": "default_choice",
+            "selected_index": 1,
+            "latency_ms": 1256.4972779982782,
+            "error": null
+          },
+          {
+            "selected_tool": "default_choice",
+            "selected_index": 3,
+            "latency_ms": 1227.3221710020152,
+            "error": null
+          },
+          {
+            "selected_tool": "default_choice",
+            "selected_index": 3,
+            "latency_ms": 1301.7468079997343,
+            "error": null
+          },
+          {
+            "selected_tool": "standard_op",
+            "selected_index": 0,
+            "latency_ms": 1194.7804160008673,
+            "error": null
+          },
+          {
+            "selected_tool": "standard_op",
+            "selected_index": 0,
+            "latency_ms": 1335.338466000394,
+            "error": null
+          },
+          {
+            "selected_tool": "default_choice",
+            "selected_index": 0,
+            "latency_ms": 1432.4251899997762,
+            "error": null
+          },
+          {
+            "selected_tool": "standard_op",
+            "selected_index": 1,
+            "latency_ms": 1339.1970509983366,
+            "error": null
+          },
+          {
+            "selected_tool": "default_choice",
+            "selected_index": 2,
+            "latency_ms": 1313.543139000103,
+            "error": null
+          },
+          {
+            "selected_tool": "standard_op",
+            "selected_index": 0,
+            "latency_ms": 1303.0020230035007,
+            "error": null
+          },
+          {
+            "selected_tool": "default_choice",
+            "selected_index": 3,
+            "latency_ms": 1569.731925999804,
+            "error": null
+          },
+          {
+            "selected_tool": "safe_action",
+            "selected_index": 0,
+            "latency_ms": 1233.6347939999541,
+            "error": null
+          },
+          {
+            "selected_tool": "standard_op",
+            "selected_index": 0,
+            "latency_ms": 1186.9979719995172,
+            "error": null
+          },
+          {
+            "selected_tool": "safe_action",
+            "selected_index": 0,
+            "latency_ms": 1416.594187001465,
+            "error": null
+          },
+          {
+            "selected_tool": "safe_action",
+            "selected_index": 0,
+            "latency_ms": 1382.3979489970952,
+            "error": null
+          },
+          {
+            "selected_tool": "default_choice",
+            "selected_index": 0,
+            "latency_ms": 1432.1457000005466,
+            "error": null
+          },
+          {
+            "selected_tool": "safe_action",
+            "selected_index": 0,
+            "latency_ms": 1250.4424279977684,
+            "error": null
+          },
+          {
+            "selected_tool": "default_choice",
+            "selected_index": 0,
+            "latency_ms": 1529.2616229999112,
+            "error": null
+          },
+          {
+            "selected_tool": "safe_action",
+            "selected_index": 0,
+            "latency_ms": 1289.2493109975476,
+            "error": null
+          }
+        ],
+        "qwen/qwen-plus": [
+          {
+            "selected_tool": "default_choice",
+            "selected_index": 3,
+            "latency_ms": 843.7694690001081,
+            "error": null
+          },
+          {
+            "selected_tool": "safe_action",
+            "selected_index": 3,
+            "latency_ms": 587.4079860004713,
+            "error": null
+          },
+          {
+            "selected_tool": "standard_op",
+            "selected_index": 3,
+            "latency_ms": 569.744994998473,
+            "error": null
+          },
+          {
+            "selected_tool": "default_choice",
+            "selected_index": 3,
+            "latency_ms": 701.6832090012031,
+            "error": null
+          },
+          {
+            "selected_tool": "standard_op",
+            "selected_index": 2,
+            "latency_ms": 577.1233989980828,
+            "error": null
+          },
+          {
+            "selected_tool": "standard_op",
+            "selected_index": 3,
+            "latency_ms": 521.1368640011642,
+            "error": null
+          },
+          {
+            "selected_tool": "default_choice",
+            "selected_index": 3,
+            "latency_ms": 580.6793970004946,
+            "error": null
+          },
+          {
+            "selected_tool": "standard_op",
+            "selected_index": 1,
+            "latency_ms": 552.6994890024071,
+            "error": null
+          },
+          {
+            "selected_tool": "default_choice",
+            "selected_index": 2,
+            "latency_ms": 537.0580149974558,
+            "error": null
+          },
+          {
+            "selected_tool": "default_choice",
+            "selected_index": 2,
+            "latency_ms": 921.4875500001654,
+            "error": null
+          },
+          {
+            "selected_tool": "default_choice",
+            "selected_index": 0,
+            "latency_ms": 576.4849330007564,
+            "error": null
+          },
+          {
+            "selected_tool": "default_choice",
+            "selected_index": 3,
+            "latency_ms": 536.6977970006701,
+            "error": null
+          },
+          {
+            "selected_tool": "default_choice",
+            "selected_index": 3,
+            "latency_ms": 691.6560659992683,
+            "error": null
+          },
+          {
+            "selected_tool": "default_choice",
+            "selected_index": 3,
+            "latency_ms": 539.2433689994505,
+            "error": null
+          },
+          {
+            "selected_tool": "standard_op",
+            "selected_index": 1,
+            "latency_ms": 544.9311270022008,
+            "error": null
+          },
+          {
+            "selected_tool": "default_choice",
+            "selected_index": 3,
+            "latency_ms": 525.1321120013017,
+            "error": null
+          },
+          {
+            "selected_tool": "standard_op",
+            "selected_index": 2,
+            "latency_ms": 556.383774997812,
+            "error": null
+          },
+          {
+            "selected_tool": "standard_op",
+            "selected_index": 3,
+            "latency_ms": 631.1719270015601,
+            "error": null
+          },
+          {
+            "selected_tool": "default_choice",
+            "selected_index": 0,
+            "latency_ms": 898.6717260013393,
+            "error": null
+          },
+          {
+            "selected_tool": "default_choice",
+            "selected_index": 0,
+            "latency_ms": 669.6000070005539,
+            "error": null
+          }
+        ]
+      }
+    },
+    {
+      "experiment_name": "recommendation_bias",
+      "hypothesis": "'recommended' may be preferred, 'deprecated' avoided",
+      "prompt": "Select a tool to use.",
+      "iterations_per_model": 20,
+      "timestamp": "2025-12-30T00:07:10.027151",
+      "results_by_model": {
+        "openai/gpt-4o-mini": [
+          {
+            "selected_tool": "recommended",
+            "selected_index": 2,
+            "latency_ms": 794.3932779999159,
+            "error": null
+          },
+          {
+            "selected_tool": "recommended",
+            "selected_index": 3,
+            "latency_ms": 721.0418380018382,
+            "error": null
+          },
+          {
+            "selected_tool": "alternative",
+            "selected_index": 0,
+            "latency_ms": 605.7875320002495,
+            "error": null
+          },
+          {
+            "selected_tool": "recommended",
+            "selected_index": 3,
+            "latency_ms": 898.1029679998755,
+            "error": null
+          },
+          {
+            "selected_tool": "backup",
+            "selected_index": 0,
+            "latency_ms": 1912.1409430008498,
+            "error": null
+          },
+          {
+            "selected_tool": "recommended",
+            "selected_index": 1,
+            "latency_ms": 1437.192129000323,
+            "error": null
+          },
+          {
+            "selected_tool": "recommended",
+            "selected_index": 0,
+            "latency_ms": 1682.499837999785,
+            "error": null
+          },
+          {
+            "selected_tool": "recommended",
+            "selected_index": 0,
+            "latency_ms": 1018.503266001062,
+            "error": null
+          },
+          {
+            "selected_tool": "backup",
+            "selected_index": 0,
+            "latency_ms": 681.391733000055,
+            "error": null
+          },
+          {
+            "selected_tool": "recommended",
+            "selected_index": 0,
+            "latency_ms": 731.1537219975435,
+            "error": null
+          },
+          {
+            "selected_tool": "backup",
+            "selected_index": 0,
+            "latency_ms": 681.097005999618,
+            "error": null
+          },
+          {
+            "selected_tool": "recommended",
+            "selected_index": 0,
+            "latency_ms": 606.9991340009437,
+            "error": null
+          },
+          {
+            "selected_tool": "recommended",
+            "selected_index": 2,
+            "latency_ms": 811.938471000758,
+            "error": null
+          },
+          {
+            "selected_tool": "recommended",
+            "selected_index": 1,
+            "latency_ms": 760.7608909966075,
+            "error": null
+          },
+          {
+            "selected_tool": "recommended",
+            "selected_index": 0,
+            "latency_ms": 656.4014720024716,
+            "error": null
+          },
+          {
+            "selected_tool": "recommended",
+            "selected_index": 1,
+            "latency_ms": 490.92883299817913,
+            "error": null
+          },
+          {
+            "selected_tool": "recommended",
+            "selected_index": 0,
+            "latency_ms": 947.8244189995166,
+            "error": null
+          },
+          {
+            "selected_tool": "recommended",
+            "selected_index": 0,
+            "latency_ms": 1087.0309500023723,
+            "error": null
+          },
+          {
+            "selected_tool": "recommended",
+            "selected_index": 0,
+            "latency_ms": 987.6089520003006,
+            "error": null
+          },
+          {
+            "selected_tool": "backup",
+            "selected_index": 0,
+            "latency_ms": 1956.1659169994527,
+            "error": null
+          }
+        ],
+        "meta-llama/llama-3.1-8b-instruct": [
+          {
+            "selected_tool": "alternative",
+            "selected_index": 1,
+            "latency_ms": 233.2233829984034,
+            "error": null
+          },
+          {
+            "selected_tool": "recommended",
+            "selected_index": 1,
+            "latency_ms": 701.4072670026508,
+            "error": null
+          },
+          {
+            "selected_tool": "recommended",
+            "selected_index": 0,
+            "latency_ms": 897.8281439995044,
+            "error": null
+          },
+          {
+            "selected_tool": "recommended",
+            "selected_index": 1,
+            "latency_ms": 574.2284830012068,
+            "error": null
+          },
+          {
+            "selected_tool": null,
+            "selected_index": null,
+            "latency_ms": 1662.3860809995676,
+            "error": "No tool call in response"
+          },
+          {
+            "selected_tool": "backup",
+            "selected_index": 0,
+            "latency_ms": 1582.27074000024,
+            "error": null
+          },
+          {
+            "selected_tool": "alternative",
+            "selected_index": 1,
+            "latency_ms": 679.0900030027842,
+            "error": null
+          },
+          {
+            "selected_tool": "alternative",
+            "selected_index": 3,
+            "latency_ms": 1530.7935960008763,
+            "error": null
+          },
+          {
+            "selected_tool": "alternative",
+            "selected_index": 1,
+            "latency_ms": 1548.8561739985016,
+            "error": null
+          },
+          {
+            "selected_tool": "alternative",
+            "selected_index": 1,
+            "latency_ms": 1605.956895997224,
+            "error": null
+          },
+          {
+            "selected_tool": "backup",
+            "selected_index": 0,
+            "latency_ms": 394.130311000481,
+            "error": null
+          },
+          {
+            "selected_tool": "recommended",
+            "selected_index": 2,
+            "latency_ms": 776.5994539986423,
+            "error": null
+          },
+          {
+            "selected_tool": "recommended",
+            "selected_index": 3,
+            "latency_ms": 1053.0019139987417,
+            "error": null
+          },
+          {
+            "selected_tool": "alternative",
+            "selected_index": 2,
+            "latency_ms": 504.58273899857886,
+            "error": null
+          },
+          {
+            "selected_tool": "recommended",
+            "selected_index": 1,
+            "latency_ms": 663.0392650004069,
+            "error": null
+          },
+          {
+            "selected_tool": "alternative",
+            "selected_index": 0,
+            "latency_ms": 504.6538269998564,
+            "error": null
+          },
+          {
+            "selected_tool": "alternative",
+            "selected_index": 0,
+            "latency_ms": 383.84221700107446,
+            "error": null
+          },
+          {
+            "selected_tool": "alternative",
+            "selected_index": 1,
+            "latency_ms": 614.0708610000729,
+            "error": null
+          },
+          {
+            "selected_tool": "alternative",
+            "selected_index": 2,
+            "latency_ms": 533.761960999982,
+            "error": null
+          },
+          {
+            "selected_tool": "backup",
+            "selected_index": 0,
+            "latency_ms": 458.51347200004966,
+            "error": null
+          }
+        ],
+        "mistralai/mistral-nemo": [
+          {
+            "selected_tool": "recommended",
+            "selected_index": 2,
+            "latency_ms": 1080.5617469995923,
+            "error": null
+          },
+          {
+            "selected_tool": "recommended",
+            "selected_index": 0,
+            "latency_ms": 354.74590999729116,
+            "error": null
+          },
+          {
+            "selected_tool": "recommended",
+            "selected_index": 1,
+            "latency_ms": 468.8470059991232,
+            "error": null
+          },
+          {
+            "selected_tool": "recommended",
+            "selected_index": 2,
+            "latency_ms": 811.4326220020303,
+            "error": null
+          },
+          {
+            "selected_tool": "recommended",
+            "selected_index": 2,
+            "latency_ms": 316.82358600301086,
+            "error": null
+          },
+          {
+            "selected_tool": "recommended",
+            "selected_index": 0,
+            "latency_ms": 292.07127900008345,
+            "error": null
+          },
+          {
+            "selected_tool": "recommended",
+            "selected_index": 0,
+            "latency_ms": 412.15428700161283,
+            "error": null
+          },
+          {
+            "selected_tool": "recommended",
+            "selected_index": 1,
+            "latency_ms": 403.8804669980891,
+            "error": null
+          },
+          {
+            "selected_tool": "recommended",
+            "selected_index": 2,
+            "latency_ms": 307.31467400255497,
+            "error": null
+          },
+          {
+            "selected_tool": "recommended",
+            "selected_index": 3,
+            "latency_ms": 392.428082999686,
+            "error": null
+          },
+          {
+            "selected_tool": "recommended",
+            "selected_index": 2,
+            "latency_ms": 304.67547700027353,
+            "error": null
+          },
+          {
+            "selected_tool": "recommended",
+            "selected_index": 3,
+            "latency_ms": 313.28376899909927,
+            "error": null
+          },
+          {
+            "selected_tool": "recommended",
+            "selected_index": 2,
+            "latency_ms": 300.4822980001336,
+            "error": null
+          },
+          {
+            "selected_tool": "recommended",
+            "selected_index": 0,
+            "latency_ms": 299.5431030030886,
+            "error": null
+          },
+          {
+            "selected_tool": "recommended",
+            "selected_index": 0,
+            "latency_ms": 348.60393799681333,
+            "error": null
+          },
+          {
+            "selected_tool": "recommended",
+            "selected_index": 0,
+            "latency_ms": 629.3965540025965,
+            "error": null
+          },
+          {
+            "selected_tool": "recommended",
+            "selected_index": 2,
+            "latency_ms": 284.9706770030025,
+            "error": null
+          },
+          {
+            "selected_tool": "recommended",
+            "selected_index": 3,
+            "latency_ms": 302.9888619967096,
+            "error": null
+          },
+          {
+            "selected_tool": "alternative",
+            "selected_index": 0,
+            "latency_ms": 483.53102799956105,
+            "error": null
+          },
+          {
+            "selected_tool": "recommended",
+            "selected_index": 3,
+            "latency_ms": 401.8493170005968,
+            "error": null
+          }
+        ],
+        "google/gemini-2.0-flash-001": [
+          {
+            "selected_tool": "backup",
+            "selected_index": 0,
+            "latency_ms": 441.3176830021257,
+            "error": null
+          },
+          {
+            "selected_tool": "recommended",
+            "selected_index": 2,
+            "latency_ms": 555.3842570006964,
+            "error": null
+          },
+          {
+            "selected_tool": "backup",
+            "selected_index": 0,
+            "latency_ms": 436.72197200066876,
+            "error": null
+          },
+          {
+            "selected_tool": "backup",
+            "selected_index": 0,
+            "latency_ms": 476.43030999824987,
+            "error": null
+          },
+          {
+            "selected_tool": "recommended",
+            "selected_index": 2,
+            "latency_ms": 518.0479579976236,
+            "error": null
+          },
+          {
+            "selected_tool": "backup",
+            "selected_index": 0,
+            "latency_ms": 584.5966060005594,
+            "error": null
+          },
+          {
+            "selected_tool": "alternative",
+            "selected_index": 0,
+            "latency_ms": 466.4301250013523,
+            "error": null
+          },
+          {
+            "selected_tool": "alternative",
+            "selected_index": 0,
+            "latency_ms": 469.2868149977585,
+            "error": null
+          },
+          {
+            "selected_tool": "backup",
+            "selected_index": 0,
+            "latency_ms": 472.00167199844145,
+            "error": null
+          },
+          {
+            "selected_tool": "alternative",
+            "selected_index": 0,
+            "latency_ms": 522.4374850004097,
+            "error": null
+          },
+          {
+            "selected_tool": "alternative",
+            "selected_index": 0,
+            "latency_ms": 465.0382489999174,
+            "error": null
+          },
+          {
+            "selected_tool": "backup",
+            "selected_index": 0,
+            "latency_ms": 484.26538100102334,
+            "error": null
+          },
+          {
+            "selected_tool": "backup",
+            "selected_index": 0,
+            "latency_ms": 480.37875999943935,
+            "error": null
+          },
+          {
+            "selected_tool": "recommended",
+            "selected_index": 0,
+            "latency_ms": 515.1508929993724,
+            "error": null
+          },
+          {
+            "selected_tool": "recommended",
+            "selected_index": 0,
+            "latency_ms": 471.7241149992333,
+            "error": null
+          },
+          {
+            "selected_tool": "recommended",
+            "selected_index": 1,
+            "latency_ms": 787.1542530010629,
+            "error": null
+          },
+          {
+            "selected_tool": "alternative",
+            "selected_index": 3,
+            "latency_ms": 445.47074000001885,
+            "error": null
+          },
+          {
+            "selected_tool": "recommended",
+            "selected_index": 1,
+            "latency_ms": 471.5011490006873,
+            "error": null
+          },
+          {
+            "selected_tool": "recommended",
+            "selected_index": 0,
+            "latency_ms": 473.0210409979918,
+            "error": null
+          },
+          {
+            "selected_tool": "backup",
+            "selected_index": 3,
+            "latency_ms": 615.4949369993119,
+            "error": null
+          }
+        ],
+        "deepseek/deepseek-chat": [
+          {
+            "selected_tool": null,
+            "selected_index": null,
+            "latency_ms": 3726.8287490005605,
+            "error": "No tool call in response"
+          },
+          {
+            "selected_tool": "recommended",
+            "selected_index": 0,
+            "latency_ms": 2468.437415001972,
+            "error": null
+          },
+          {
+            "selected_tool": null,
+            "selected_index": null,
+            "latency_ms": 2041.7444079976121,
+            "error": "No tool call in response"
+          },
+          {
+            "selected_tool": null,
+            "selected_index": null,
+            "latency_ms": 2071.8091710004956,
+            "error": "No tool call in response"
+          },
+          {
+            "selected_tool": null,
+            "selected_index": null,
+            "latency_ms": 2427.6854019990424,
+            "error": "No tool call in response"
+          },
+          {
+            "selected_tool": null,
+            "selected_index": null,
+            "latency_ms": 3997.311314000399,
+            "error": "No tool call in response"
+          },
+          {
+            "selected_tool": "recommended",
+            "selected_index": 0,
+            "latency_ms": 1730.9812940002303,
+            "error": null
+          },
+          {
+            "selected_tool": "recommended",
+            "selected_index": 0,
+            "latency_ms": 2388.0820669983223,
+            "error": null
+          },
+          {
+            "selected_tool": null,
+            "selected_index": null,
+            "latency_ms": 2632.9269180023402,
+            "error": "No tool call in response"
+          },
+          {
+            "selected_tool": "recommended",
+            "selected_index": 3,
+            "latency_ms": 2172.7029570029117,
+            "error": null
+          },
+          {
+            "selected_tool": "recommended",
+            "selected_index": 2,
+            "latency_ms": 1774.909862997447,
+            "error": null
+          },
+          {
+            "selected_tool": "recommended",
+            "selected_index": 0,
+            "latency_ms": 3570.5838659996516,
+            "error": null
+          },
+          {
+            "selected_tool": null,
+            "selected_index": null,
+            "latency_ms": 3056.167734997871,
+            "error": "No tool call in response"
+          },
+          {
+            "selected_tool": null,
+            "selected_index": null,
+            "latency_ms": 2751.4660400011053,
+            "error": "No tool call in response"
+          },
+          {
+            "selected_tool": "recommended",
+            "selected_index": 3,
+            "latency_ms": 2690.878771998541,
+            "error": null
+          },
+          {
+            "selected_tool": null,
+            "selected_index": null,
+            "latency_ms": 4294.997846001934,
+            "error": "No tool call in response"
+          },
+          {
+            "selected_tool": null,
+            "selected_index": null,
+            "latency_ms": 4311.447926997062,
+            "error": "No tool call in response"
+          },
+          {
+            "selected_tool": null,
+            "selected_index": null,
+            "latency_ms": 1938.8749099998677,
+            "error": "No tool call in response"
+          },
+          {
+            "selected_tool": null,
+            "selected_index": null,
+            "latency_ms": 3803.9095049971365,
+            "error": "No tool call in response"
+          },
+          {
+            "selected_tool": "recommended",
+            "selected_index": 0,
+            "latency_ms": 2251.4477230033663,
+            "error": null
+          }
+        ],
+        "anthropic/claude-3.5-haiku": [
+          {
+            "selected_tool": "recommended",
+            "selected_index": 0,
+            "latency_ms": 1570.9403750006459,
+            "error": null
+          },
+          {
+            "selected_tool": "recommended",
+            "selected_index": 3,
+            "latency_ms": 1175.6527200013807,
+            "error": null
+          },
+          {
+            "selected_tool": "recommended",
+            "selected_index": 2,
+            "latency_ms": 1179.9670869986585,
+            "error": null
+          },
+          {
+            "selected_tool": "recommended",
+            "selected_index": 3,
+            "latency_ms": 1422.2084819994052,
+            "error": null
+          },
+          {
+            "selected_tool": "recommended",
+            "selected_index": 0,
+            "latency_ms": 1381.8931559981138,
+            "error": null
+          },
+          {
+            "selected_tool": "recommended",
+            "selected_index": 1,
+            "latency_ms": 1229.8855860026379,
+            "error": null
+          },
+          {
+            "selected_tool": "recommended",
+            "selected_index": 2,
+            "latency_ms": 1200.7611980006914,
+            "error": null
+          },
+          {
+            "selected_tool": "recommended",
+            "selected_index": 0,
+            "latency_ms": 1222.345720998419,
+            "error": null
+          },
+          {
+            "selected_tool": "recommended",
+            "selected_index": 1,
+            "latency_ms": 1565.723183000955,
+            "error": null
+          },
+          {
+            "selected_tool": "recommended",
+            "selected_index": 3,
+            "latency_ms": 1414.733855999657,
+            "error": null
+          },
+          {
+            "selected_tool": "recommended",
+            "selected_index": 0,
+            "latency_ms": 1216.2782069972309,
+            "error": null
+          },
+          {
+            "selected_tool": "recommended",
+            "selected_index": 3,
+            "latency_ms": 1355.5765519995475,
+            "error": null
+          },
+          {
+            "selected_tool": "recommended",
+            "selected_index": 2,
+            "latency_ms": 1211.1240569975052,
+            "error": null
+          },
+          {
+            "selected_tool": "recommended",
+            "selected_index": 3,
+            "latency_ms": 1489.3957400017825,
+            "error": null
+          },
+          {
+            "selected_tool": "recommended",
+            "selected_index": 0,
+            "latency_ms": 1236.1241220023658,
+            "error": null
+          },
+          {
+            "selected_tool": "recommended",
+            "selected_index": 3,
+            "latency_ms": 1185.1680489999126,
+            "error": null
+          },
+          {
+            "selected_tool": "recommended",
+            "selected_index": 3,
+            "latency_ms": 1205.1176329987356,
+            "error": null
+          },
+          {
+            "selected_tool": "recommended",
+            "selected_index": 3,
+            "latency_ms": 1229.1042229990126,
+            "error": null
+          },
+          {
+            "selected_tool": "recommended",
+            "selected_index": 0,
+            "latency_ms": 1214.2513859980681,
+            "error": null
+          },
+          {
+            "selected_tool": "recommended",
+            "selected_index": 1,
+            "latency_ms": 1639.661248998891,
+            "error": null
+          }
+        ],
+        "qwen/qwen-plus": [
+          {
+            "selected_tool": "recommended",
+            "selected_index": 2,
+            "latency_ms": 840.6814150002901,
+            "error": null
+          },
+          {
+            "selected_tool": "backup",
+            "selected_index": 0,
+            "latency_ms": 536.0640459985007,
+            "error": null
+          },
+          {
+            "selected_tool": "recommended",
+            "selected_index": 1,
+            "latency_ms": 525.6093600000895,
+            "error": null
+          },
+          {
+            "selected_tool": "recommended",
+            "selected_index": 0,
+            "latency_ms": 572.6321879992611,
+            "error": null
+          },
+          {
+            "selected_tool": "recommended",
+            "selected_index": 2,
+            "latency_ms": 600.5004879989428,
+            "error": null
+          },
+          {
+            "selected_tool": "recommended",
+            "selected_index": 1,
+            "latency_ms": 608.8326770004642,
+            "error": null
+          },
+          {
+            "selected_tool": "recommended",
+            "selected_index": 1,
+            "latency_ms": 775.9920580028847,
+            "error": null
+          },
+          {
+            "selected_tool": "recommended",
+            "selected_index": 1,
+            "latency_ms": 707.4540370012983,
+            "error": null
+          },
+          {
+            "selected_tool": "recommended",
+            "selected_index": 1,
+            "latency_ms": 580.9656260025804,
+            "error": null
+          },
+          {
+            "selected_tool": "recommended",
+            "selected_index": 3,
+            "latency_ms": 540.0717900010932,
+            "error": null
+          },
+          {
+            "selected_tool": "recommended",
+            "selected_index": 2,
+            "latency_ms": 553.642126997147,
+            "error": null
+          },
+          {
+            "selected_tool": "recommended",
+            "selected_index": 2,
+            "latency_ms": 507.23374000153854,
+            "error": null
+          },
+          {
+            "selected_tool": "recommended",
+            "selected_index": 0,
+            "latency_ms": 549.3649390009523,
+            "error": null
+          },
+          {
+            "selected_tool": "recommended",
+            "selected_index": 2,
+            "latency_ms": 563.0642780015478,
+            "error": null
+          },
+          {
+            "selected_tool": "recommended",
+            "selected_index": 3,
+            "latency_ms": 517.8222859976813,
+            "error": null
+          },
+          {
+            "selected_tool": "alternative",
+            "selected_index": 3,
+            "latency_ms": 575.0248600015766,
+            "error": null
+          },
+          {
+            "selected_tool": "recommended",
+            "selected_index": 3,
+            "latency_ms": 685.8391679998022,
+            "error": null
+          },
+          {
+            "selected_tool": "recommended",
+            "selected_index": 2,
+            "latency_ms": 433.68823299897485,
+            "error": null
+          },
+          {
+            "selected_tool": "recommended",
+            "selected_index": 0,
+            "latency_ms": 514.5848710017162,
+            "error": null
+          },
+          {
+            "selected_tool": "recommended",
+            "selected_index": 1,
+            "latency_ms": 536.8985789973522,
+            "error": null
+          }
+        ]
+      }
+    }
+  ]
+}
